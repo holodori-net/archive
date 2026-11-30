@@ -1,0 +1,15 @@
+{
+  "bannerAssetId": "img_banner_full_shop-membership-261201",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/1a9cd68ed9e4b08ef3a89df7d7394f496ee94274981d1d54cee841978b8d08dc/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "655cd59e39961a8c751f9c1d96b53883c42c6a4ba10027955271f19c19d20c78.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/1cd251f3a53ccbedb344c0db3e31e657bca8fb18c5616446cfb88582afccb54b.jpg"
+    }
+  ],
+  "startTime": "1796068800000",
+  "title": "会员新增“贴图”功能！",
+  "type": 4
+}
