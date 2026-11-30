@@ -6,8 +6,7 @@
   "currentEventIds": [
     "event_mission-beginner_mission",
     "event_mission-shogi_celebration-261125",
-    "marathon_event-normal-010",
-    "marathon_event-relay-004"
+    "marathon_event-normal-010"
   ],
   "currentGachaIds": [
     "gacha-common-normal-001",
@@ -17,7 +16,7 @@
     "gacha-pickup-normal-261126-free",
     "gacha-pickup-select-261126"
   ],
-  "databaseMasterVersion": "da2c2b5b55c5c125d9b3da17d61c6c4082e146f655ca5a501c248799a38f61f1",
+  "databaseMasterVersion": "2df01217d6e251ff602ae1ed3c1cda5b2bba78359084548ab964ec5ee4f82f85",
   "events": {
     "event_mission-area03-release-260929": [
       "jpn",
