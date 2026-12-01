@@ -16,7 +16,7 @@
     "gacha-pickup-normal-261126-free",
     "gacha-pickup-select-261126"
   ],
-  "databaseMasterVersion": "2df01217d6e251ff602ae1ed3c1cda5b2bba78359084548ab964ec5ee4f82f85",
+  "databaseMasterVersion": "189cd716231d2725cf148a8777a78f9a77aed4267c11dee06331048771e207d0",
   "events": {
     "event_mission-area03-release-260929": [
       "jpn",
@@ -279,7 +279,7 @@
     "gacha-pickup-select-261114",
     "gacha-pickup-select-261126"
   ],
-  "masterVersion": "2df01217d6e251ff602ae1ed3c1cda5b2bba78359084548ab964ec5ee4f82f85",
+  "masterVersion": "189cd716231d2725cf148a8777a78f9a77aed4267c11dee06331048771e207d0",
   "notices": {
     "notice-mal-list-confirmed": [
       "jpn",
@@ -826,6 +826,14 @@
       "chs"
     ],
     "notice-news-music-release-261029": [
+      "jpn",
+      "eng",
+      "ind",
+      "kor",
+      "cht",
+      "chs"
+    ],
+    "notice-news-music-release-261201": [
       "jpn",
       "eng",
       "ind",

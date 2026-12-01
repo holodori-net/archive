@@ -1,0 +1,19 @@
+{
+  "bannerAssetId": "img_banner_full_music-release-m0726",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/c0dbe298334435972a5919b9a9bca5e0ea023f6e6bd56816751bc0ea0942cbd2/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "4c0d857607f75965d66105e601dc3f8ccf8bfbff8e0849a2a4eb7f5d1d093f9f.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/d307d393de58662a2722c47098b1d019ba18f63ffff53a2f0656765387db9dd7.jpg"
+    },
+    {
+      "path": "57ba6c83702535655db477e87267ffdb249e0f77013ddb3f521fa3060981a4d2.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/50ffad5d4b6129da82a8c55192a17610722ba6b95bf74bada96a00923b826dc9.jpg"
+    }
+  ],
+  "startTime": "1796126400000",
+  "title": "악곡 「HEADSHOT」 추가!",
+  "type": 5
+}

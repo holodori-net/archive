@@ -1,0 +1,19 @@
+{
+  "bannerAssetId": "img_banner_full_music-release-m0726",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/1848cc27865ecc240dabf6e67b944bea74237319f2bc21e4068eafc4da2b8710/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "33e58d3b744eeaa48dfe0c96ca3cf993755c022bdeacd0f97d3aae4ef1cf9e94.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/42a8a98682beed5af478462a811606e6b109d247c0de525e94db3914f9af1e83.jpg"
+    },
+    {
+      "path": "57ba6c83702535655db477e87267ffdb249e0f77013ddb3f521fa3060981a4d2.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/5eaeb3ed654d472ceb318ebbc64fc9398ee3b61df72d6e6b956334014cdd6284.jpg"
+    }
+  ],
+  "startTime": "1796126400000",
+  "title": "Song added: HEADSHOT",
+  "type": 5
+}
