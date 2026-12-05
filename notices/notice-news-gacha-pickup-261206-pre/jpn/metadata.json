@@ -1,0 +1,23 @@
+{
+  "bannerAssetId": "img_banner_full_gacha-pickup-261206",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/2bd52cc5eb16785ad3fa13833751e6c0a9cc2abee08451e965be88340a9761fe/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "597f68c920b9c73d6c5c58e34e862706124ae6da085a90b212f21bcb3b289a33.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/f87234d2d1bc51f00812bd9e2df3484a6f76738f9ddf107636a8e1676589123b.jpg"
+    },
+    {
+      "path": "c07ac1d5da868c36c395b20ad170ec4859052a994bccdd407aa9a8a62bc9746e.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/489c62d73cbf8c8a8e72754c45887d1afc1ca0d7a2310bf4d6f4d053e2cce914.jpg"
+    },
+    {
+      "path": "216a0f789acb8286913fbebe5fbb19d3f4aa3fe9e242efd8e67017e07f58f590.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/ba8f1509eff4faca2236f90efc5e65be9da50429138b3f95fa2bf4c6806ac794.jpg"
+    }
+  ],
+  "startTime": "1796464800000",
+  "title": "【予告】Your Present, Me♡ガチャ開催！",
+  "type": 1
+}

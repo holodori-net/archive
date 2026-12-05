@@ -1,0 +1,23 @@
+{
+  "bannerAssetId": "img_banner_full_gacha-pickup-261206",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/4a26df53a779a1f45d80f7de592a82a76b925aa4472cbacc76d3ce8afd5e4986/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "37a3bb86a51516dd114714a8860d7904d20db8961c5c1b76c5301aefb7337495.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/515173831909f0e4e454c5a66685232556ac8c3775b5023baebf2b34925dcab4.jpg"
+    },
+    {
+      "path": "c07ac1d5da868c36c395b20ad170ec4859052a994bccdd407aa9a8a62bc9746e.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/e6e93a88304f149c28c3d586d2118fb2ee37db37e26e1726285585b979d0eea7.jpg"
+    },
+    {
+      "path": "216a0f789acb8286913fbebe5fbb19d3f4aa3fe9e242efd8e67017e07f58f590.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/63186c4125306e781629c57949c2ca0d6c5528379055aeaf0da0ca15e73a78df.jpg"
+    }
+  ],
+  "startTime": "1796464800000",
+  "title": "[PENGUMUMAN] Gacha Hadiah Spesial: Aku!♡ Dimulai!",
+  "type": 1
+}
