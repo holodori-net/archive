@@ -1,7 +1,7 @@
 {
   "app": {
-    "versionCode": 1794558081,
-    "versionName": "1.3.0"
+    "versionCode": 1795686214,
+    "versionName": "1.3.1"
   },
   "currentEventIds": [
     "event_mission-beginner_mission",
@@ -819,6 +819,14 @@
       "chs"
     ],
     "notice-news-mission-training_support-261105": [
+      "jpn",
+      "eng",
+      "ind",
+      "kor",
+      "cht",
+      "chs"
+    ],
+    "notice-news-mission-training_support-261205": [
       "jpn",
       "eng",
       "ind",
