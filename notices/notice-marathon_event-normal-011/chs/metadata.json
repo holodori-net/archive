@@ -1,0 +1,39 @@
+{
+  "bannerAssetId": "img_banner_full_marathon_event-normal-011",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/f4ccc5fa5634c18d2ce4738b769b578bc1518dc8da39cb10c620c37dbff94376/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "3f71f04e4e827f323e05f23445825e2d9b7da7c10326dc1fb228487d797d5e95.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/fb7d064477c19b05563337e91d76951b60aa87d7c7d4dd7be32d5a2a434999c9.jpg"
+    },
+    {
+      "path": "7b80977676508951fde26f7bac692162171c33ceaf3cf33d14f3afa81f090bc8.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/7ae2317c04001fa4004957de0b0ec402407806b33f7d86a2a3bf4e516cfad95d.jpg"
+    },
+    {
+      "path": "f141ef60c1e983b540c0f7e270e8e7a29173dc049b297de8111296667e4aa1f4.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/35d2677949244060775f75e0fd28507162d6cd19f73f2b7e4a69df2b11bd687a.jpg"
+    },
+    {
+      "path": "250a2a61cf0939b94e469dfd6f116fd506cfd6fe62a91aaceb6ae7ed1e7548c5.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/46c55498c3143fa6f8ef5553a5542f3e86d745236bcf95970751da2e5bb5e4d1.jpg"
+    },
+    {
+      "path": "b807bcb6c7c56162c7749e22d8007f69996095512baed979d69e7f6dbffcc94e.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/1a2cc958980d2dcec56e4e3406ab4f7c1e7d5b8e0938fefa576a4235fe2530ba.jpg"
+    },
+    {
+      "path": "3efaf1d1175e1b70b504a465ed93e453312fdae6f7b0c26969a7ea4ed1bdc2f6.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/6c42edc55b8fff49df96139e5baac9b2acc371558d31d09232a161345d05e04f.jpg"
+    },
+    {
+      "path": "31e41e4ac8473c069913c46ca97727bdcd3f75b9c7fbdf37af94cc4dc2f73381.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/0e7d1ca41ae0c97d36f928d633bb5827a0cf83a0a4882f4edc2063d35717f047.jpg"
+    }
+  ],
+  "startTime": "1796526000000",
+  "title": "得分挑战活动《在飘雪的平安夜将蝴蝶结解开》上线！",
+  "type": 2
+}

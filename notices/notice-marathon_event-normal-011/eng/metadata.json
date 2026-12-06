@@ -1,0 +1,39 @@
+{
+  "bannerAssetId": "img_banner_full_marathon_event-normal-011",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/127546f70ae29a7dbc8a992318f5ac2f94aced097bf9d8d0862ec1c33db5b81b/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "4437255b6e0eca209daed35bdf997dd406e25077ec6a547cbd08e130ccd318fb.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/3bab567a977ee6fed5cd822796cf232d22964d150248509f925401441962c373.jpg"
+    },
+    {
+      "path": "32ff2c0e607f0b6c121e34323db132f8a26fdcdc5bc7e3261dac418c445d076d.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/93f55d8509f20d731b51307524fe5258a81f331ea66475e10cc553160e53aba4.jpg"
+    },
+    {
+      "path": "f141ef60c1e983b540c0f7e270e8e7a29173dc049b297de8111296667e4aa1f4.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/34a13fdf5dd94db2a8400b72f4f96824b47147eb79859e43a5fbac4030c0e57e.jpg"
+    },
+    {
+      "path": "7a6289a2daaf7941b4ff6646c65381bc7eb803bfea2db27062839da3a4baf843.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/49f52c43e860a123cab2e7868a736d3210d16a6b1cce44ec1ea69a48dd9be2e8.jpg"
+    },
+    {
+      "path": "05f4e7f55a2d79106c6c44d94e47462856abd9550bdd3213cb182e060279dc93.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/a24bac10be4f2d8ef07fab069b29d8706ea3dc4ca436d8f707018759507cafb2.jpg"
+    },
+    {
+      "path": "d8f6b7c85ee10b4576cb7bb978dbeba9cda86ff31181221c9eb6c2457e4ac33d.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/78973f34e4b6e85d4283d7425b435d31884cdeba3663330c563fcbf552239800.jpg"
+    },
+    {
+      "path": "d83432c039ea17042245a78d340344b0e1ee8047311190b1bcba24162195d28b.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/765a4914aafc68be7010f2567e3371ce439201bdb66d1e012205297776ab2041.jpg"
+    }
+  ],
+  "startTime": "1796526000000",
+  "title": "The Score Challenge Event \"Untying Snowbound Secrets\" is now underway!",
+  "type": 2
+}
