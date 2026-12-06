@@ -1,0 +1,23 @@
+{
+  "bannerAssetId": "img_banner_full_gacha-pickup-261206",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/c6a1f508f25f4de0572542368335d6b62a7956eabb0fa39491118135790f3e4c/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "b9695021325506308474d06202c6abd005561c85b898fdd7c7742fda6701e0ee.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/e83a6cd5ef493d0b73f6caf98b23d1f0bafe2af9ab5a4a0d7bacc60d890f1813.jpg"
+    },
+    {
+      "path": "c07ac1d5da868c36c395b20ad170ec4859052a994bccdd407aa9a8a62bc9746e.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/7049b3ae5721ff732a46088dbdafc03a4ebce063c6f2593cd4ea73d90b694f71.jpg"
+    },
+    {
+      "path": "216a0f789acb8286913fbebe5fbb19d3f4aa3fe9e242efd8e67017e07f58f590.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/f4bcbecc7a3f6cb129f56bbbf547e53bfc8c0904eb0abae78e0f44e08ba63eee.jpg"
+    }
+  ],
+  "startTime": "1796522400000",
+  "title": "\"Wrapped Up Just For You♡ Gacha\" is now live!",
+  "type": 1
+}

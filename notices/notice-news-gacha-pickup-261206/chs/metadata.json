@@ -1,0 +1,23 @@
+{
+  "bannerAssetId": "img_banner_full_gacha-pickup-261206",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/779969e8ca06f7f5e03cded6cb8138a4596196a90fc55e2bc7b09bc81c8d70b3/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "910d4cdfa3c58f45d7a8c69010c37129553f11356c1316f244c53c58dfa387de.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/b5e79449080eea4f2d163f8b3e0412d0e30d857204bdcdd277e188fe66c8e3ba.jpg"
+    },
+    {
+      "path": "c07ac1d5da868c36c395b20ad170ec4859052a994bccdd407aa9a8a62bc9746e.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/af2efed846fceb45dfac698421d43219278bea14ce5d42e56cbff7c30849c0e6.jpg"
+    },
+    {
+      "path": "216a0f789acb8286913fbebe5fbb19d3f4aa3fe9e242efd8e67017e07f58f590.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/01a92b5421664f8a5fa3a16205a0469cc567c3ffa11cb6e92cfc92edf18d6b22.jpg"
+    }
+  ],
+  "startTime": "1796522400000",
+  "title": "Your Present, Me♡扭蛋上线！",
+  "type": 1
+}

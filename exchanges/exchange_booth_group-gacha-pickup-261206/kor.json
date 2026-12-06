@@ -1,0 +1,24 @@
+{
+  "booths": [
+    {
+      "id": "exchange_booth-gacha-pickup-261206",
+      "items": [
+        {
+          "boothItemId": "exchange_booth_fixed_item-gacha-pickup-261206-001",
+          "boothItemType": 2,
+          "description": "",
+          "name": ""
+        },
+        {
+          "boothItemId": "exchange_booth_fixed_item-gacha-pickup-261206-002",
+          "boothItemType": 2,
+          "description": "",
+          "name": ""
+        }
+      ],
+      "name": "Your Present, Me♡ 뽑기 Pt 교환소"
+    }
+  ],
+  "id": "exchange_booth_group-gacha-pickup-261206",
+  "name": "Your Present, Me♡ 뽑기 Pt 교환소"
+}

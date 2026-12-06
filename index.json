@@ -14,11 +14,9 @@
     "gacha-common-normal-001",
     "gacha-common-ticket_r4-001",
     "gacha-common-ticket_r5-001",
-    "gacha-fixed-261126",
-    "gacha-pickup-normal-261126-free",
-    "gacha-pickup-select-261126"
+    "gacha-pickup-normal-261206"
   ],
-  "databaseMasterVersion": "98c733bd600f31ff29c85939f9d3515879b2c4255f22b533e9075d58f8477bdc",
+  "databaseMasterVersion": "e3c663d672b9f9f8eeb87eec60115f4ce37bc4de43ff405fcd1557242395dd54",
   "events": {
     "event_mission-area03-release-260929": [
       "jpn",
@@ -182,6 +180,14 @@
       "cht",
       "chs"
     ],
+    "exchange_booth_group-gacha-pickup-261206": [
+      "jpn",
+      "eng",
+      "ind",
+      "kor",
+      "cht",
+      "chs"
+    ],
     "exchange_booth_group-marathon_event-normal-007": [
       "jpn",
       "eng",
@@ -247,25 +253,11 @@
       "iconAssetId": "common-ticket_r4-001"
     },
     {
-      "gachaGroupId": "gacha_group-pickup-normal-261126-free",
+      "gachaGroupId": "gacha_group-pickup-normal-261206",
       "gachaIds": [
-        "gacha-pickup-normal-261126-free"
+        "gacha-pickup-normal-261206"
       ],
-      "iconAssetId": "pickup-normal-261126"
-    },
-    {
-      "gachaGroupId": "gacha_group-pickup-select-261126",
-      "gachaIds": [
-        "gacha-pickup-select-261126"
-      ],
-      "iconAssetId": "pickup-select-261126"
-    },
-    {
-      "gachaGroupId": "gacha_group-fixed-261126",
-      "gachaIds": [
-        "gacha-fixed-261126"
-      ],
-      "iconAssetId": "fixed-261126"
+      "iconAssetId": "pickup-normal-261206"
     },
     {
       "gachaGroupId": "gacha_group-common-normal-001",
@@ -289,6 +281,7 @@
     "gacha-pickup-normal-261106",
     "gacha-pickup-normal-261114",
     "gacha-pickup-normal-261126-free",
+    "gacha-pickup-normal-261206",
     "gacha-pickup-select-260929",
     "gacha-pickup-select-261007",
     "gacha-pickup-select-261019",
@@ -604,6 +597,14 @@
       "chs"
     ],
     "notice-news-gacha-pickup-261126-pre": [
+      "jpn",
+      "eng",
+      "ind",
+      "kor",
+      "cht",
+      "chs"
+    ],
+    "notice-news-gacha-pickup-261206": [
       "jpn",
       "eng",
       "ind",
