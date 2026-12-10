@@ -7,7 +7,6 @@
     "event_mission-beginner_mission",
     "event_mission-shogi_celebration-261125",
     "event_mission-training_support-261205",
-    "marathon_event-normal-010",
     "marathon_event-normal-011"
   ],
   "currentGachaIds": [
@@ -16,7 +15,7 @@
     "gacha-common-ticket_r5-001",
     "gacha-pickup-normal-261206"
   ],
-  "databaseMasterVersion": "92db6503322b911e6941052ec66d4a10bcc753f3cdb11889c7c7efc90989c78c",
+  "databaseMasterVersion": "f3183ebf39419e79f16f3aed9b85300922023160b207dc90f12c39e8a4314f99",
   "events": {
     "event_mission-area03-release-260929": [
       "jpn",
