@@ -1,0 +1,23 @@
+{
+  "bannerAssetId": "img_banner_full_birthday-chr-03009-261212",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/577d5d8f70576a89c5c4a7c3323ea7ae70164840d19b5dbdae0b88da19c52f49/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "b23b51d035970f523e669ab444ee386fa9eca56938b6208dd3ae529aeace6920.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/0991d42d951fa14b31516eb2f90e3ce16ed597efb3c5bf10a03276f6ad9e5d21.jpg"
+    },
+    {
+      "path": "faad56889d6993fb5e9740ddad34701c1497ec5262337b491c66516fb2fba149.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/78690eac3b7e5ea23414e35365bc57b87d9933105cf3c760e4b2804d04f10f68.jpg"
+    },
+    {
+      "path": "327c713628f27919638c77140dad95189cd4d3a308d07d7a4a4c081df1444fcc.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/304eb03ab7e1cb4f7e3bc2c126f93708c60f93e481281f48b592a940b2d02079.jpg"
+    }
+  ],
+  "startTime": "1797001200000",
+  "title": "Happy Birthday! 코보 카나에루",
+  "type": 6
+}

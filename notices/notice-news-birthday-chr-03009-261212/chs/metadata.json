@@ -1,0 +1,23 @@
+{
+  "bannerAssetId": "img_banner_full_birthday-chr-03009-261212",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/1ec2061eb8391d7ef28b058240a7dd379eac568e13c559fcf4325ddc5c54e487/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "b23b51d035970f523e669ab444ee386fa9eca56938b6208dd3ae529aeace6920.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/f7b017ddd803b804730fd401973c28d19c5da974a27c6a242a1ea52f9d3c170b.jpg"
+    },
+    {
+      "path": "faad56889d6993fb5e9740ddad34701c1497ec5262337b491c66516fb2fba149.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/32fafcc1abc0fbca8cbed8cf5c6329843ed64acbc9ef6a4507cd4fcf12d0241c.jpg"
+    },
+    {
+      "path": "327c713628f27919638c77140dad95189cd4d3a308d07d7a4a4c081df1444fcc.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/ed2ae31c6646402b825226e1ebee0c923eb2b3333b1219e871f647898be9fcc8.jpg"
+    }
+  ],
+  "startTime": "1797001200000",
+  "title": "Happy Birthday！Kobo Kanaeru",
+  "type": 6
+}
