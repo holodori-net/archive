@@ -1,0 +1,23 @@
+{
+  "bannerAssetId": "img_banner_full_birthday-chr-00010-261213",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/8695efd02d2b4a9714a51d668d656954a21d92ee9c296d5793473a38a524d3af/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "6ce7511527bf6e99c2f88919def3e9a604ea2bb51318ca5667fbc8a76f47c2ec.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/0e0da3f150cf0141ead46c8111cf4b0f48abf8779f2c95f1e679c8237b02afef.jpg"
+    },
+    {
+      "path": "8ffd3a36858bda7fe0f893d452fcb33cdfd6d2786442c7d5981e6c906362905a.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/da7e0dde4a3bd50dc15bf475b187b2e9818cb1d34a73de8898cc09fde52933f7.jpg"
+    },
+    {
+      "path": "64d9940aa203a8b28dee054fb027b705c8b8f401000322fc5f2b48a0b6c78031.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/ebe8a6fe297a3ecd76ebf4ae8d6f487ac060cb0dbaf400690612f55ab9b5d82e.jpg"
+    }
+  ],
+  "startTime": "1797087600000",
+  "title": "Happy Birthday! Nakiri Ayame",
+  "type": 6
+}
