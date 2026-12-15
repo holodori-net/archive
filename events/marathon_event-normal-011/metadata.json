@@ -315,7 +315,7 @@
             ]
           },
           {
-            "endRank": "20000",
+            "endRank": "25000",
             "groupId": "music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01",
             "marathonRankingGradeId": "marathon_ranking_grade-silver",
             "musicId": "m0412",
@@ -328,7 +328,7 @@
             ]
           },
           {
-            "endRank": "30000",
+            "endRank": "50000",
             "groupId": "music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01",
             "marathonRankingGradeId": "marathon_ranking_grade-bronze",
             "musicId": "m0412",
@@ -393,7 +393,7 @@
             ]
           },
           {
-            "endRank": "20000",
+            "endRank": "25000",
             "groupId": "music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01",
             "marathonRankingGradeId": "marathon_ranking_grade-silver",
             "musicId": "m0526",
@@ -406,7 +406,7 @@
             ]
           },
           {
-            "endRank": "30000",
+            "endRank": "50000",
             "groupId": "music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01",
             "marathonRankingGradeId": "marathon_ranking_grade-bronze",
             "musicId": "m0526",
@@ -471,7 +471,7 @@
             ]
           },
           {
-            "endRank": "20000",
+            "endRank": "25000",
             "groupId": "music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01",
             "marathonRankingGradeId": "marathon_ranking_grade-silver",
             "musicId": "m0530",
@@ -484,7 +484,7 @@
             ]
           },
           {
-            "endRank": "30000",
+            "endRank": "50000",
             "groupId": "music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01",
             "marathonRankingGradeId": "marathon_ranking_grade-bronze",
             "musicId": "m0530",
@@ -560,51 +560,7 @@
         "marathonScoreRewards": [],
         "marathonTotalMusicHighestScoreRankingRewards": [
           {
-            "endRank": "10000",
-            "groupId": "total_music_highest_score_reward-marathon_event-normal-011-chapter-01",
-            "marathonRankingGradeId": "marathon_ranking_grade-gold",
-            "rewards": [
-              {
-                "quantity": "500",
-                "resourceId": "",
-                "resourceType": 1001
-              },
-              {
-                "quantity": "1",
-                "resourceId": "emblem-total_music_highest_score_reward-marathon_event-normal-011-chapter-01-gold",
-                "resourceType": 11
-              },
-              {
-                "quantity": "40000",
-                "resourceId": "item-event_badge-marathon_event-normal-011-chapter-01",
-                "resourceType": 3
-              }
-            ]
-          },
-          {
-            "endRank": "1000",
-            "groupId": "total_music_highest_score_reward-marathon_event-normal-011-chapter-01",
-            "marathonRankingGradeId": "marathon_ranking_grade-diamond",
-            "rewards": [
-              {
-                "quantity": "700",
-                "resourceId": "",
-                "resourceType": 1001
-              },
-              {
-                "quantity": "1",
-                "resourceId": "emblem-total_music_highest_score_reward-marathon_event-normal-011-chapter-01-diamond",
-                "resourceType": 11
-              },
-              {
-                "quantity": "70000",
-                "resourceId": "item-event_badge-marathon_event-normal-011-chapter-01",
-                "resourceType": 3
-              }
-            ]
-          },
-          {
-            "endRank": "25000",
+            "endRank": "100000",
             "groupId": "total_music_highest_score_reward-marathon_event-normal-011-chapter-01",
             "marathonRankingGradeId": "marathon_ranking_grade-silver",
             "rewards": [
@@ -626,29 +582,7 @@
             ]
           },
           {
-            "endRank": "50000",
-            "groupId": "total_music_highest_score_reward-marathon_event-normal-011-chapter-01",
-            "marathonRankingGradeId": "marathon_ranking_grade-bronze",
-            "rewards": [
-              {
-                "quantity": "300",
-                "resourceId": "",
-                "resourceType": 1001
-              },
-              {
-                "quantity": "1",
-                "resourceId": "emblem-total_music_highest_score_reward-marathon_event-normal-011-chapter-01-bronze",
-                "resourceType": 11
-              },
-              {
-                "quantity": "20000",
-                "resourceId": "item-event_badge-marathon_event-normal-011-chapter-01",
-                "resourceType": 3
-              }
-            ]
-          },
-          {
-            "endRank": "5000",
+            "endRank": "10000",
             "groupId": "total_music_highest_score_reward-marathon_event-normal-011-chapter-01",
             "marathonRankingGradeId": "marathon_ranking_grade-platinum",
             "rewards": [
@@ -670,7 +604,7 @@
             ]
           },
           {
-            "endRank": "500",
+            "endRank": "1000",
             "groupId": "total_music_highest_score_reward-marathon_event-normal-011-chapter-01",
             "marathonRankingGradeId": "marathon_ranking_grade-dream",
             "rewards": [
@@ -686,6 +620,72 @@
               },
               {
                 "quantity": "80000",
+                "resourceId": "item-event_badge-marathon_event-normal-011-chapter-01",
+                "resourceType": 3
+              }
+            ]
+          },
+          {
+            "endRank": "200000",
+            "groupId": "total_music_highest_score_reward-marathon_event-normal-011-chapter-01",
+            "marathonRankingGradeId": "marathon_ranking_grade-bronze",
+            "rewards": [
+              {
+                "quantity": "300",
+                "resourceId": "",
+                "resourceType": 1001
+              },
+              {
+                "quantity": "1",
+                "resourceId": "emblem-total_music_highest_score_reward-marathon_event-normal-011-chapter-01-bronze",
+                "resourceType": 11
+              },
+              {
+                "quantity": "20000",
+                "resourceId": "item-event_badge-marathon_event-normal-011-chapter-01",
+                "resourceType": 3
+              }
+            ]
+          },
+          {
+            "endRank": "50000",
+            "groupId": "total_music_highest_score_reward-marathon_event-normal-011-chapter-01",
+            "marathonRankingGradeId": "marathon_ranking_grade-gold",
+            "rewards": [
+              {
+                "quantity": "500",
+                "resourceId": "",
+                "resourceType": 1001
+              },
+              {
+                "quantity": "1",
+                "resourceId": "emblem-total_music_highest_score_reward-marathon_event-normal-011-chapter-01-gold",
+                "resourceType": 11
+              },
+              {
+                "quantity": "40000",
+                "resourceId": "item-event_badge-marathon_event-normal-011-chapter-01",
+                "resourceType": 3
+              }
+            ]
+          },
+          {
+            "endRank": "5000",
+            "groupId": "total_music_highest_score_reward-marathon_event-normal-011-chapter-01",
+            "marathonRankingGradeId": "marathon_ranking_grade-diamond",
+            "rewards": [
+              {
+                "quantity": "700",
+                "resourceId": "",
+                "resourceType": 1001
+              },
+              {
+                "quantity": "1",
+                "resourceId": "emblem-total_music_highest_score_reward-marathon_event-normal-011-chapter-01-diamond",
+                "resourceType": 11
+              },
+              {
+                "quantity": "70000",
                 "resourceId": "item-event_badge-marathon_event-normal-011-chapter-01",
                 "resourceType": 3
               }

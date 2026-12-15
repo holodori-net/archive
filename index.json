@@ -11,8 +11,6 @@
   ],
   "currentGachaIds": [
     "gacha-common-normal-001",
-    "gacha-common-ticket_r4-001",
-    "gacha-common-ticket_r5-001",
     "gacha-pickup-normal-261206"
   ],
   "databaseMasterVersion": "f3183ebf39419e79f16f3aed9b85300922023160b207dc90f12c39e8a4314f99",
@@ -245,20 +243,6 @@
     ]
   },
   "groups": [
-    {
-      "gachaGroupId": "gacha_group-common-ticket_r5-001",
-      "gachaIds": [
-        "gacha-common-ticket_r5-001"
-      ],
-      "iconAssetId": "common-ticket_r5-001"
-    },
-    {
-      "gachaGroupId": "gacha_group-common-ticket_r4-001",
-      "gachaIds": [
-        "gacha-common-ticket_r4-001"
-      ],
-      "iconAssetId": "common-ticket_r4-001"
-    },
     {
       "gachaGroupId": "gacha_group-pickup-normal-261206",
       "gachaIds": [
