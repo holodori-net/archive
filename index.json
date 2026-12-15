@@ -7,7 +7,8 @@
     "event_mission-beginner_mission",
     "event_mission-shogi_celebration-261125",
     "event_mission-training_support-261205",
-    "marathon_event-normal-011"
+    "marathon_event-normal-011",
+    "marathon_event-relay-005"
   ],
   "currentGachaIds": [
     "gacha-common-normal-001",
@@ -104,6 +105,14 @@
       "chs"
     ],
     "marathon_event-relay-004": [
+      "jpn",
+      "eng",
+      "ind",
+      "kor",
+      "cht",
+      "chs"
+    ],
+    "marathon_event-relay-005": [
       "jpn",
       "eng",
       "ind",
