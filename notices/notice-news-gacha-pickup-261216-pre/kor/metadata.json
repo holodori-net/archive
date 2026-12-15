@@ -1,0 +1,31 @@
+{
+  "bannerAssetId": "img_banner_full_gacha-pickup-261216",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/c17b638757ecdb35f6c67c402cc8d8a245a782ac4081c01e9fe59605744aac47/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "f0d8d2d43f18c195b400feb1ad0bdd9e704d01b6624743e4f96f057168b09949.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/6a0877c7db4055b5d48812716934b10b487a3cabe04ba2b3f8caa83f29352bba.jpg"
+    },
+    {
+      "path": "070ab650d51333ede99b58af3d55121a2ae8229d17ba0e42395fdec2b86cb278.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/d957a4e9425467d4ca7834d62c68596c99e87e6a0c6c0cae9ce9c245dfde11bc.jpg"
+    },
+    {
+      "path": "c456395b2c21f1ed6d86d4b7786959b2e16a409f7dafd6bd615c309d212f5463.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/e9cafc05498e17c147b6f4e3a529cfc2c9f7f40b2b7972dfd8561ac9e2146076.jpg"
+    },
+    {
+      "path": "6e5b9332a15ee5a06437f86dcdc94d893f839bec0b4a7c0f994f2d1cb1e24d29.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/52b31d5b2f8fced7f487aef6466bdf817dbf6a4e9c118165a9730bfeebe029ad.jpg"
+    },
+    {
+      "path": "8ad4787f9f6964caa0474f699aa8b1754065cd95694e2cb9e37a21575dbb31f8.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/8ac7d28cd8723d11806b7d8e938ab2a0f325b33b21b12f47977cc1161fa5e7c9.jpg"
+    }
+  ],
+  "startTime": "1797328800000",
+  "title": "【예고】빛나는☆Illuminated Holiday 뽑기 개최!",
+  "type": 1
+}

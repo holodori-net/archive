@@ -1,0 +1,31 @@
+{
+  "bannerAssetId": "img_banner_full_gacha-pickup-261216",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/06590cd889680d6bb2c0a7ba62bcba433129791773582257a45a59c365b161a1/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "9325f75eab7fd25afb990693c3431f25171b4b992f29433abe051833e5a23bcf.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/abb3ffe63e11697b3d98b5b7fb08ea92f63fd8eb360f71ab47d618fadd7237a2.jpg"
+    },
+    {
+      "path": "070ab650d51333ede99b58af3d55121a2ae8229d17ba0e42395fdec2b86cb278.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/b7e8b294600588b2b9a8fd1e8334cd730273bd17d21df3c7c7c4e93e4b415222.jpg"
+    },
+    {
+      "path": "c456395b2c21f1ed6d86d4b7786959b2e16a409f7dafd6bd615c309d212f5463.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/4e9cd8ead97de224b8df65fdce3882362138b47ae6dbd7060addd7305da349d4.jpg"
+    },
+    {
+      "path": "6e5b9332a15ee5a06437f86dcdc94d893f839bec0b4a7c0f994f2d1cb1e24d29.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/e11c774339d47b6eead8e579b5f9de2f13f0e1c1f6b72bc5de5dd24d3f1ee0ed.jpg"
+    },
+    {
+      "path": "8ad4787f9f6964caa0474f699aa8b1754065cd95694e2cb9e37a21575dbb31f8.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/a5046cc58666c6f8b7a978a695a402531bd7e9e3965241934deced5ee6acb99f.jpg"
+    }
+  ],
+  "startTime": "1797328800000",
+  "title": "[PENGUMUMAN] Gacha Malam Liburan Gemerlap Dimulai!",
+  "type": 1
+}

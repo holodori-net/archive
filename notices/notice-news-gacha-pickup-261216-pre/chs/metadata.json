@@ -1,0 +1,31 @@
+{
+  "bannerAssetId": "img_banner_full_gacha-pickup-261216",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/0bc586b5557f5ba8e624da3b26188fb01a655e75f0c6f10231d8d89111f58a89/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "597915170650d4980c63ab7edb08ac6fa601893002ae7433864c54bbb0f4c238.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/59bf04282d0b15117595e225ebe87d0d4b3b87ad8cb5372453c3135848a1f7bd.jpg"
+    },
+    {
+      "path": "070ab650d51333ede99b58af3d55121a2ae8229d17ba0e42395fdec2b86cb278.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/0cf1a0b8211b39b593fb12681f9cbfd6491891d61e0d3b8348a393b03a2e18d9.jpg"
+    },
+    {
+      "path": "c456395b2c21f1ed6d86d4b7786959b2e16a409f7dafd6bd615c309d212f5463.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/1fc2c2fc068c39c7219b308bc48d6860c952e3480ef9d76fa7022794ddbdb2a0.jpg"
+    },
+    {
+      "path": "6e5b9332a15ee5a06437f86dcdc94d893f839bec0b4a7c0f994f2d1cb1e24d29.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/6310e8d1eeeba5f6e34784e760d66fe7b44442777213cc9396dcbb651e547e96.jpg"
+    },
+    {
+      "path": "8ad4787f9f6964caa0474f699aa8b1754065cd95694e2cb9e37a21575dbb31f8.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/f76ec24b7dc4125bb0b893ca9b166f2486f3f72e525ce3cca157e5dfbc4b8a77.jpg"
+    }
+  ],
+  "startTime": "1797328800000",
+  "title": "【预告】闪烁☆Illuminated Holiday扭蛋即将上线！",
+  "type": 1
+}

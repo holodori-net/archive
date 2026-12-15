@@ -13,7 +13,7 @@
     "gacha-common-normal-001",
     "gacha-pickup-normal-261206"
   ],
-  "databaseMasterVersion": "f3183ebf39419e79f16f3aed9b85300922023160b207dc90f12c39e8a4314f99",
+  "databaseMasterVersion": "c5d099e9ef3e2d213b4bce52dd1f9d7deeb148055fb4ee60f1da6606687b0589",
   "events": {
     "event_mission-area03-release-260929": [
       "jpn",
@@ -281,7 +281,7 @@
     "gacha-pickup-select-261114",
     "gacha-pickup-select-261126"
   ],
-  "masterVersion": "f3183ebf39419e79f16f3aed9b85300922023160b207dc90f12c39e8a4314f99",
+  "masterVersion": "c5d099e9ef3e2d213b4bce52dd1f9d7deeb148055fb4ee60f1da6606687b0589",
   "notices": {
     "notice-mal-list-confirmed": [
       "jpn",
@@ -396,6 +396,14 @@
       "chs"
     ],
     "notice-marathon_event-relay-004-pre": [
+      "jpn",
+      "eng",
+      "ind",
+      "kor",
+      "cht",
+      "chs"
+    ],
+    "notice-marathon_event-relay-005-pre": [
       "jpn",
       "eng",
       "ind",
@@ -628,6 +636,14 @@
       "chs"
     ],
     "notice-news-gacha-pickup-261206-pre": [
+      "jpn",
+      "eng",
+      "ind",
+      "kor",
+      "cht",
+      "chs"
+    ],
+    "notice-news-gacha-pickup-261216-pre": [
       "jpn",
       "eng",
       "ind",

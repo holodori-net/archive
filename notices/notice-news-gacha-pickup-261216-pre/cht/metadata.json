@@ -1,0 +1,31 @@
+{
+  "bannerAssetId": "img_banner_full_gacha-pickup-261216",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/2b86f23e558a6498fa55aae609768f57dc65867d3ef3b46eea851b45347c4d94/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "fea7e115aead833bf8e8b03cf258fe253b5c99a18c347e9678e3a5baf26c3386.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/a56de9b6bca3777af5b0fa6c4de202486043b960570d55179b43b2feedadc106.jpg"
+    },
+    {
+      "path": "070ab650d51333ede99b58af3d55121a2ae8229d17ba0e42395fdec2b86cb278.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/3a3309425178d6c147113810d525c60e6978584b9424b72b32ac108343426197.jpg"
+    },
+    {
+      "path": "c456395b2c21f1ed6d86d4b7786959b2e16a409f7dafd6bd615c309d212f5463.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/af23757e5b53b099cd7db0635eb3180cff470d2ae7ddb70e63c44a72cc90a173.jpg"
+    },
+    {
+      "path": "6e5b9332a15ee5a06437f86dcdc94d893f839bec0b4a7c0f994f2d1cb1e24d29.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/fa100341f52306f4a0ff41266ac39fb645fba3d51fd7c72f243146cecfbc9caf.jpg"
+    },
+    {
+      "path": "8ad4787f9f6964caa0474f699aa8b1754065cd95694e2cb9e37a21575dbb31f8.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/e993b5d8248524f5ca6f11a19c200f94184d83052602d9589dc5330a2cc87cef.jpg"
+    }
+  ],
+  "startTime": "1797328800000",
+  "title": "【預告】閃耀☆Illuminated Holiday轉蛋活動開始！",
+  "type": 1
+}
