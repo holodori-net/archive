@@ -1,4 +1,24 @@
 {
   "eventId": "marathon_event-relay-005",
+  "marathonInfo": {
+    "marathonChapters": [
+      {
+        "id": "marathon_event-relay-005-chapter-01",
+        "scoreName": "Event Pt"
+      },
+      {
+        "id": "marathon_event-relay-005-chapter-02",
+        "scoreName": "Event Pt"
+      },
+      {
+        "id": "marathon_event-relay-005-chapter-03",
+        "scoreName": "Event Pt"
+      },
+      {
+        "id": "marathon_event-relay-005-chapter-04",
+        "scoreName": "Event Pt"
+      }
+    ]
+  },
   "name": "Event Spotlight"
 }
