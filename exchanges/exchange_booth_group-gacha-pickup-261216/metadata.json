@@ -1,0 +1,132 @@
+{
+  "backgroundAssetId": "default-001",
+  "booths": [
+    {
+      "boothType": 1,
+      "endTime": "1798250399000",
+      "id": "exchange_booth-gacha-pickup-261216",
+      "items": [
+        {
+          "boothItemId": "exchange_booth_fixed_item-gacha-pickup-261216-001",
+          "boothItemType": 2,
+          "consumptions": [
+            {
+              "discountRatioPermil": 0,
+              "originalQuantity": "200",
+              "quantity": "200",
+              "resourceId": "gacha_point-pickup-261216",
+              "resourceType": 18
+            }
+          ],
+          "endTime": "0",
+          "limitQuantity": 10,
+          "nextResetTime": "0",
+          "releaseTime": "1797389410765",
+          "resetIntervalType": 0,
+          "rewards": [
+            {
+              "quantity": "1",
+              "resourceId": "card-00012-5-uniq-0126-00",
+              "resourceType": 2
+            }
+          ],
+          "thumbnailAssetId": "",
+          "unlockConditionGroupId": ""
+        },
+        {
+          "boothItemId": "exchange_booth_fixed_item-gacha-pickup-261216-002",
+          "boothItemType": 2,
+          "consumptions": [
+            {
+              "discountRatioPermil": 0,
+              "originalQuantity": "200",
+              "quantity": "200",
+              "resourceId": "gacha_point-pickup-261216",
+              "resourceType": 18
+            }
+          ],
+          "endTime": "0",
+          "limitQuantity": 10,
+          "nextResetTime": "0",
+          "releaseTime": "1797389410765",
+          "resetIntervalType": 0,
+          "rewards": [
+            {
+              "quantity": "1",
+              "resourceId": "card-00034-5-uniq-0127-00",
+              "resourceType": 2
+            }
+          ],
+          "thumbnailAssetId": "",
+          "unlockConditionGroupId": ""
+        },
+        {
+          "boothItemId": "exchange_booth_fixed_item-gacha-pickup-261216-003",
+          "boothItemType": 2,
+          "consumptions": [
+            {
+              "discountRatioPermil": 0,
+              "originalQuantity": "200",
+              "quantity": "200",
+              "resourceId": "gacha_point-pickup-261216",
+              "resourceType": 18
+            }
+          ],
+          "endTime": "0",
+          "limitQuantity": 10,
+          "nextResetTime": "0",
+          "releaseTime": "1797389410765",
+          "resetIntervalType": 0,
+          "rewards": [
+            {
+              "quantity": "1",
+              "resourceId": "card-04012-5-uniq-0129-00",
+              "resourceType": 2
+            }
+          ],
+          "thumbnailAssetId": "",
+          "unlockConditionGroupId": ""
+        },
+        {
+          "boothItemId": "exchange_booth_fixed_item-gacha-pickup-261216-004",
+          "boothItemType": 2,
+          "consumptions": [
+            {
+              "discountRatioPermil": 0,
+              "originalQuantity": "200",
+              "quantity": "200",
+              "resourceId": "gacha_point-pickup-261216",
+              "resourceType": 18
+            }
+          ],
+          "endTime": "0",
+          "limitQuantity": 10,
+          "nextResetTime": "0",
+          "releaseTime": "1797389410765",
+          "resetIntervalType": 0,
+          "rewards": [
+            {
+              "quantity": "1",
+              "resourceId": "card-06003-5-uniq-0128-00",
+              "resourceType": 2
+            }
+          ],
+          "thumbnailAssetId": "",
+          "unlockConditionGroupId": ""
+        }
+      ],
+      "nextResetTime": "0",
+      "unlockConditionGroupId": ""
+    }
+  ],
+  "color1": "",
+  "color2": "",
+  "color3": "",
+  "color4": "",
+  "headerAssetId": "default-001",
+  "hookColor": "",
+  "iconAssetId": "",
+  "id": "exchange_booth_group-gacha-pickup-261216",
+  "logoAssetId": "default-001",
+  "pegboardColor": ""
+}

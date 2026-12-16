@@ -1,0 +1,31 @@
+{
+  "bannerAssetId": "img_banner_full_gacha-pickup-261216",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/34d943322a77573b0c6aeb0f10e752ffbe3bed2a1f44f3c7a63ce9bf8bcb7cc0/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "d561b07599befa8ead5c0b138f55ff5d4958e8a596ab9d2fe66365814ab57114.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/7d30411061c7dbd752bbf8dc55536f31c2cb7147368c50c7e31d4c9e33455604.jpg"
+    },
+    {
+      "path": "070ab650d51333ede99b58af3d55121a2ae8229d17ba0e42395fdec2b86cb278.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/2dcb63ed2a18c0f4e07cc4f14d3b541981046f30ff1ffaf47fe658a80d423ce2.jpg"
+    },
+    {
+      "path": "c456395b2c21f1ed6d86d4b7786959b2e16a409f7dafd6bd615c309d212f5463.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/840930975ee36fd8a5d68991246944d293f2745471eae9692f840196338fed08.jpg"
+    },
+    {
+      "path": "6e5b9332a15ee5a06437f86dcdc94d893f839bec0b4a7c0f994f2d1cb1e24d29.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/1825923f8af35f717ec2fd2995a895daaf0de743d4ef63857c1201cd0d9fee97.jpg"
+    },
+    {
+      "path": "8ad4787f9f6964caa0474f699aa8b1754065cd95694e2cb9e37a21575dbb31f8.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/76d37323af4bbda60ae784cf65c452cf66400e29298cfba7c00a79810edced6a.jpg"
+    }
+  ],
+  "startTime": "1797386400000",
+  "title": "\"Radiant Illuminated Night Gacha\" is now live!",
+  "type": 1
+}

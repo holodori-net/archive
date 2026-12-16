@@ -10,7 +10,8 @@
   ],
   "currentGachaIds": [
     "gacha-common-normal-001",
-    "gacha-pickup-normal-261206"
+    "gacha-pickup-normal-261216",
+    "gacha-pickup-select-261216"
   ],
   "databaseMasterVersion": "c5d099e9ef3e2d213b4bce52dd1f9d7deeb148055fb4ee60f1da6606687b0589",
   "events": {
@@ -192,6 +193,14 @@
       "cht",
       "chs"
     ],
+    "exchange_booth_group-gacha-pickup-261216": [
+      "jpn",
+      "eng",
+      "ind",
+      "kor",
+      "cht",
+      "chs"
+    ],
     "exchange_booth_group-marathon_event-normal-007": [
       "jpn",
       "eng",
@@ -251,11 +260,18 @@
   },
   "groups": [
     {
-      "gachaGroupId": "gacha_group-pickup-normal-261206",
+      "gachaGroupId": "gacha_group-pickup-select-261216",
       "gachaIds": [
-        "gacha-pickup-normal-261206"
+        "gacha-pickup-select-261216"
       ],
-      "iconAssetId": "pickup-normal-261206"
+      "iconAssetId": "pickup-select-261216"
+    },
+    {
+      "gachaGroupId": "gacha_group-pickup-normal-261216",
+      "gachaIds": [
+        "gacha-pickup-normal-261216"
+      ],
+      "iconAssetId": "pickup-normal-261216"
     },
     {
       "gachaGroupId": "gacha_group-common-normal-001",
@@ -280,13 +296,15 @@
     "gacha-pickup-normal-261114",
     "gacha-pickup-normal-261126-free",
     "gacha-pickup-normal-261206",
+    "gacha-pickup-normal-261216",
     "gacha-pickup-select-260929",
     "gacha-pickup-select-261007",
     "gacha-pickup-select-261019",
     "gacha-pickup-select-261029",
     "gacha-pickup-select-261106",
     "gacha-pickup-select-261114",
-    "gacha-pickup-select-261126"
+    "gacha-pickup-select-261126",
+    "gacha-pickup-select-261216"
   ],
   "masterVersion": "c5d099e9ef3e2d213b4bce52dd1f9d7deeb148055fb4ee60f1da6606687b0589",
   "notices": {
@@ -643,6 +661,14 @@
       "chs"
     ],
     "notice-news-gacha-pickup-261206-pre": [
+      "jpn",
+      "eng",
+      "ind",
+      "kor",
+      "cht",
+      "chs"
+    ],
+    "notice-news-gacha-pickup-261216": [
       "jpn",
       "eng",
       "ind",

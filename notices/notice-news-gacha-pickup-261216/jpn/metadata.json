@@ -1,0 +1,31 @@
+{
+  "bannerAssetId": "img_banner_full_gacha-pickup-261216",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/c5baee5a551f22400eb46e9bc9724f937ba4c3e2232949ac935f5ca1f0258a5c/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "82da1dcb6faf61e59a4e144a99103c2e7cdb57a93c6401a221fda01e09046796.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/65ceec04734ef7f516dcfdbcc33380f2a01071dd613581c3bb901218b633cdd0.jpg"
+    },
+    {
+      "path": "070ab650d51333ede99b58af3d55121a2ae8229d17ba0e42395fdec2b86cb278.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/2b8935093c6407bde91defa03f75f7051732038af07fc4216bc850d44922c644.jpg"
+    },
+    {
+      "path": "c456395b2c21f1ed6d86d4b7786959b2e16a409f7dafd6bd615c309d212f5463.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/9865d050a9bccb86f123c6dbb94b5e2c5dee5065b8345af163b066cccaf039f6.jpg"
+    },
+    {
+      "path": "6e5b9332a15ee5a06437f86dcdc94d893f839bec0b4a7c0f994f2d1cb1e24d29.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/ca3b56845d65d5d67f446d2cdce4a850554f6740d915f6ee0ab0061a9dd24b82.jpg"
+    },
+    {
+      "path": "922058aa6cf5c257199533f26705f25dc978e9c4ad78090e1e595c278ac9e850.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/d0e62a4aaf6ff7ea788f282e4cb8b2a0d77d3952c06a00e8b3e119dbc9b8fce0.jpg"
+    }
+  ],
+  "startTime": "1797386400000",
+  "title": "輝く☆Illuminated Holidayガチャ開催！",
+  "type": 1
+}
