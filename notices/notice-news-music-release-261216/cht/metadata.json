@@ -1,0 +1,19 @@
+{
+  "bannerAssetId": "img_banner_full_music-release-m0553",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/85306b1b1219c941f021d4f85016142b6bbccb67f5786ee19f327a8810ac8ee0/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "647b61d40780b194ef806ecaba159381c165cae6e6d678bf7c34faaa853628c5.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/3d8b948db6465b6f7e5fda7fa7b6199ce6a5e32b157065ea2939222efafa6202.jpg"
+    },
+    {
+      "path": "f595f70936bea532b591e5dbc22166ed0b918c156a6b7521f82f6dbeb4b27215.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/97c8806ef9c37edcc668e09e3d8b79d6b07f5d7aa670aa4312523622d03d2287.jpg"
+    }
+  ],
+  "startTime": "1797422400000",
+  "title": "新增樂曲「Heart＆Peace」！",
+  "type": 5
+}
