@@ -1,0 +1,25 @@
+{
+  "fixedSlotName": "必出4★以上卡池",
+  "gachaButtons": [
+    {
+      "description": "限定每日1次！",
+      "gachaButtonId": "gacha_button-gacha-pickup-normal-260919-btn_01-paid_stone-daily",
+      "name": "抽取1次"
+    },
+    {
+      "description": "",
+      "gachaButtonId": "gacha_button-gacha-pickup-normal-260919-btn_01-stone",
+      "name": "抽取1次"
+    },
+    {
+      "description": "必出1名4★以上！",
+      "gachaButtonId": "gacha_button-gacha-pickup-normal-260919-btn_10-stone",
+      "name": "抽取10次"
+    }
+  ],
+  "gachaId": "gacha-pickup-normal-260919",
+  "name": "避暑小旅行轉蛋",
+  "precaution": "",
+  "promotionSubText": "",
+  "promotionText": ""
+}

@@ -1,0 +1,25 @@
+{
+  "fixedSlotName": "★4以上確定枠",
+  "gachaButtons": [
+    {
+      "description": "1日1回限定！",
+      "gachaButtonId": "gacha_button-gacha-pickup-normal-260829-btn_01-paid_stone-daily",
+      "name": "1回引く"
+    },
+    {
+      "description": "",
+      "gachaButtonId": "gacha_button-gacha-pickup-normal-260829-btn_01-stone",
+      "name": "1回引く"
+    },
+    {
+      "description": "★4以上1人確定！",
+      "gachaButtonId": "gacha_button-gacha-pickup-normal-260829-btn_10-stone",
+      "name": "10回引く"
+    }
+  ],
+  "gachaId": "gacha-pickup-normal-260829",
+  "name": "炎天下のトロピックアイランドガチャ",
+  "precaution": "",
+  "promotionSubText": "",
+  "promotionText": ""
+}

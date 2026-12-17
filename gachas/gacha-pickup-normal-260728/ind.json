@@ -1,0 +1,25 @@
+{
+  "fixedSlotName": "Slot Jaminan ★4 ke Atas",
+  "gachaButtons": [
+    {
+      "description": "Hanya 1x sehari!",
+      "gachaButtonId": "gacha_button-gacha-pickup-normal-260728-btn_01-paid_stone-daily",
+      "name": "Tarik 1x"
+    },
+    {
+      "description": "",
+      "gachaButtonId": "gacha_button-gacha-pickup-normal-260728-btn_01-stone",
+      "name": "Tarik 1x"
+    },
+    {
+      "description": "Garansi 1 ★4 atau lebih!",
+      "gachaButtonId": "gacha_button-gacha-pickup-normal-260728-btn_10-stone",
+      "name": "Tarik 10x"
+    }
+  ],
+  "gachaId": "gacha-pickup-normal-260728",
+  "name": "Gacha Liburan Musim Panas",
+  "precaution": "",
+  "promotionSubText": "",
+  "promotionText": ""
+}

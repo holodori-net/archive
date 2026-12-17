@@ -1,0 +1,25 @@
+{
+  "fixedSlotName": "必得★4以上卡池",
+  "gachaButtons": [
+    {
+      "description": "每天仅限1次！",
+      "gachaButtonId": "gacha_button-gacha-pickup-normal-260919-btn_01-paid_stone-daily",
+      "name": "抽取1次"
+    },
+    {
+      "description": "",
+      "gachaButtonId": "gacha_button-gacha-pickup-normal-260919-btn_01-stone",
+      "name": "抽取1次"
+    },
+    {
+      "description": "必得1位★4以上！",
+      "gachaButtonId": "gacha_button-gacha-pickup-normal-260919-btn_10-stone",
+      "name": "抽取10次"
+    }
+  ],
+  "gachaId": "gacha-pickup-normal-260919",
+  "name": "寻求凉爽之旅扭蛋",
+  "precaution": "",
+  "promotionSubText": "",
+  "promotionText": ""
+}

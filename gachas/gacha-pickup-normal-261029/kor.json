@@ -1,0 +1,25 @@
+{
+  "fixedSlotName": "★4 이상 확정 슬롯",
+  "gachaButtons": [
+    {
+      "description": "1일 1회 한정!",
+      "gachaButtonId": "gacha_button-gacha-pickup-normal-261029-btn_01-paid_stone-daily",
+      "name": "1회 뽑기"
+    },
+    {
+      "description": "",
+      "gachaButtonId": "gacha_button-gacha-pickup-normal-261029-btn_01-stone",
+      "name": "1회 뽑기"
+    },
+    {
+      "description": "★4 이상 1명 확정!",
+      "gachaButtonId": "gacha_button-gacha-pickup-normal-261029-btn_10-stone",
+      "name": "10회 뽑기"
+    }
+  ],
+  "gachaId": "gacha-pickup-normal-261029",
+  "name": "변환 자재☆Cosplay Night 뽑기",
+  "precaution": "",
+  "promotionSubText": "",
+  "promotionText": ""
+}

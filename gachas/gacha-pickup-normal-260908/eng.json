@@ -1,0 +1,25 @@
+{
+  "fixedSlotName": "★4 Guaranteed or higher Slot",
+  "gachaButtons": [
+    {
+      "description": "Just once per day!",
+      "gachaButtonId": "gacha_button-gacha-pickup-normal-260908-btn_01-paid_stone-daily",
+      "name": "1-Pull"
+    },
+    {
+      "description": "",
+      "gachaButtonId": "gacha_button-gacha-pickup-normal-260908-btn_01-stone",
+      "name": "1-Pull"
+    },
+    {
+      "description": "Guaranteed 1 ★4 or higher!",
+      "gachaButtonId": "gacha_button-gacha-pickup-normal-260908-btn_10-stone",
+      "name": "10-Pulls"
+    }
+  ],
+  "gachaId": "gacha-pickup-normal-260908",
+  "name": "Secret Vacation Getaway Gacha",
+  "precaution": "",
+  "promotionSubText": "",
+  "promotionText": ""
+}
