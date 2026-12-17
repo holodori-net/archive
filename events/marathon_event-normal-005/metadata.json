@@ -1,0 +1,307 @@
+{
+  "backgroundAssetId": "img_marathon_event_normal_bg-005-01",
+  "endTime": "1791197999000",
+  "eventId": "marathon_event-normal-005",
+  "exchangeEndTime": "1791716399000",
+  "logoAssetId": "img_marathon_event_normal_logo-005-01",
+  "marathonInfo": {
+    "aggregatedRankingRevealStartTime": "1791255600000",
+    "aggregationStartTime": "1791212400000",
+    "exchangeBoothGroupId": "exchange_booth_group-marathon_event-normal-005",
+    "isMarathonScoreRankingDisable": true,
+    "marathonChapters": [
+      {
+        "autoPlayStoryId": "",
+        "backgroundAssetId": "img_marathon_event_normal_top-005-01",
+        "bgmAssetId": "",
+        "chapterNumber": 1,
+        "characterId": "",
+        "endTime": "1791197999000",
+        "eventStoryChapterId": "",
+        "id": "marathon_event-normal-005-chapter-01",
+        "marathonEventBadgeItemId": "item-event_badge-marathon_event-normal-005-chapter-01",
+        "marathonLiveMarathonScoreBonuses": [
+          {
+            "cardAttributeType": 0,
+            "cardId": "",
+            "cardPotentialUpgradeCount": "0",
+            "cardRarity": 0,
+            "characterId": "chr-00023",
+            "groupId": "live_marathon_score_bonus-marathon_event-normal-005-chapter-01",
+            "marathonScoreQuantityUpPermilUp": 300,
+            "number": 1
+          },
+          {
+            "cardAttributeType": 0,
+            "cardId": "",
+            "cardPotentialUpgradeCount": "0",
+            "cardRarity": 0,
+            "characterId": "chr-00037",
+            "groupId": "live_marathon_score_bonus-marathon_event-normal-005-chapter-01",
+            "marathonScoreQuantityUpPermilUp": 300,
+            "number": 2
+          },
+          {
+            "cardAttributeType": 0,
+            "cardId": "",
+            "cardPotentialUpgradeCount": "0",
+            "cardRarity": 0,
+            "characterId": "chr-03009",
+            "groupId": "live_marathon_score_bonus-marathon_event-normal-005-chapter-01",
+            "marathonScoreQuantityUpPermilUp": 300,
+            "number": 3
+          },
+          {
+            "cardAttributeType": 0,
+            "cardId": "",
+            "cardPotentialUpgradeCount": "0",
+            "cardRarity": 0,
+            "characterId": "chr-04012",
+            "groupId": "live_marathon_score_bonus-marathon_event-normal-005-chapter-01",
+            "marathonScoreQuantityUpPermilUp": 300,
+            "number": 4
+          },
+          {
+            "cardAttributeType": 0,
+            "cardId": "card-00023-5-uniq-0085-00",
+            "cardPotentialUpgradeCount": "0",
+            "cardRarity": 0,
+            "characterId": "",
+            "groupId": "live_marathon_score_bonus-marathon_event-normal-005-chapter-01",
+            "marathonScoreQuantityUpPermilUp": 300,
+            "number": 5
+          },
+          {
+            "cardAttributeType": 0,
+            "cardId": "card-00037-5-uniq-0086-00",
+            "cardPotentialUpgradeCount": "0",
+            "cardRarity": 0,
+            "characterId": "",
+            "groupId": "live_marathon_score_bonus-marathon_event-normal-005-chapter-01",
+            "marathonScoreQuantityUpPermilUp": 300,
+            "number": 6
+          },
+          {
+            "cardAttributeType": 0,
+            "cardId": "card-03009-5-uniq-0088-00",
+            "cardPotentialUpgradeCount": "0",
+            "cardRarity": 0,
+            "characterId": "",
+            "groupId": "live_marathon_score_bonus-marathon_event-normal-005-chapter-01",
+            "marathonScoreQuantityUpPermilUp": 300,
+            "number": 7
+          },
+          {
+            "cardAttributeType": 0,
+            "cardId": "card-04012-5-uniq-0087-00",
+            "cardPotentialUpgradeCount": "0",
+            "cardRarity": 0,
+            "characterId": "",
+            "groupId": "live_marathon_score_bonus-marathon_event-normal-005-chapter-01",
+            "marathonScoreQuantityUpPermilUp": 300,
+            "number": 8
+          },
+          {
+            "cardAttributeType": 0,
+            "cardId": "",
+            "cardPotentialUpgradeCount": "1",
+            "cardRarity": 3,
+            "characterId": "",
+            "groupId": "live_marathon_score_bonus-marathon_event-normal-005-chapter-01",
+            "marathonScoreQuantityUpPermilUp": 10,
+            "number": 9
+          },
+          {
+            "cardAttributeType": 0,
+            "cardId": "",
+            "cardPotentialUpgradeCount": "2",
+            "cardRarity": 3,
+            "characterId": "",
+            "groupId": "live_marathon_score_bonus-marathon_event-normal-005-chapter-01",
+            "marathonScoreQuantityUpPermilUp": 10,
+            "number": 10
+          },
+          {
+            "cardAttributeType": 0,
+            "cardId": "",
+            "cardPotentialUpgradeCount": "3",
+            "cardRarity": 3,
+            "characterId": "",
+            "groupId": "live_marathon_score_bonus-marathon_event-normal-005-chapter-01",
+            "marathonScoreQuantityUpPermilUp": 20,
+            "number": 11
+          },
+          {
+            "cardAttributeType": 0,
+            "cardId": "",
+            "cardPotentialUpgradeCount": "4",
+            "cardRarity": 3,
+            "characterId": "",
+            "groupId": "live_marathon_score_bonus-marathon_event-normal-005-chapter-01",
+            "marathonScoreQuantityUpPermilUp": 20,
+            "number": 12
+          },
+          {
+            "cardAttributeType": 0,
+            "cardId": "",
+            "cardPotentialUpgradeCount": "5",
+            "cardRarity": 3,
+            "characterId": "",
+            "groupId": "live_marathon_score_bonus-marathon_event-normal-005-chapter-01",
+            "marathonScoreQuantityUpPermilUp": 30,
+            "number": 13
+          },
+          {
+            "cardAttributeType": 0,
+            "cardId": "",
+            "cardPotentialUpgradeCount": "1",
+            "cardRarity": 4,
+            "characterId": "",
+            "groupId": "live_marathon_score_bonus-marathon_event-normal-005-chapter-01",
+            "marathonScoreQuantityUpPermilUp": 60,
+            "number": 14
+          },
+          {
+            "cardAttributeType": 0,
+            "cardId": "",
+            "cardPotentialUpgradeCount": "2",
+            "cardRarity": 4,
+            "characterId": "",
+            "groupId": "live_marathon_score_bonus-marathon_event-normal-005-chapter-01",
+            "marathonScoreQuantityUpPermilUp": 70,
+            "number": 15
+          },
+          {
+            "cardAttributeType": 0,
+            "cardId": "",
+            "cardPotentialUpgradeCount": "3",
+            "cardRarity": 4,
+            "characterId": "",
+            "groupId": "live_marathon_score_bonus-marathon_event-normal-005-chapter-01",
+            "marathonScoreQuantityUpPermilUp": 80,
+            "number": 16
+          },
+          {
+            "cardAttributeType": 0,
+            "cardId": "",
+            "cardPotentialUpgradeCount": "4",
+            "cardRarity": 4,
+            "characterId": "",
+            "groupId": "live_marathon_score_bonus-marathon_event-normal-005-chapter-01",
+            "marathonScoreQuantityUpPermilUp": 90,
+            "number": 17
+          },
+          {
+            "cardAttributeType": 0,
+            "cardId": "",
+            "cardPotentialUpgradeCount": "5",
+            "cardRarity": 4,
+            "characterId": "",
+            "groupId": "live_marathon_score_bonus-marathon_event-normal-005-chapter-01",
+            "marathonScoreQuantityUpPermilUp": 100,
+            "number": 18
+          },
+          {
+            "cardAttributeType": 0,
+            "cardId": "",
+            "cardPotentialUpgradeCount": "1",
+            "cardRarity": 5,
+            "characterId": "",
+            "groupId": "live_marathon_score_bonus-marathon_event-normal-005-chapter-01",
+            "marathonScoreQuantityUpPermilUp": 150,
+            "number": 19
+          },
+          {
+            "cardAttributeType": 0,
+            "cardId": "",
+            "cardPotentialUpgradeCount": "2",
+            "cardRarity": 5,
+            "characterId": "",
+            "groupId": "live_marathon_score_bonus-marathon_event-normal-005-chapter-01",
+            "marathonScoreQuantityUpPermilUp": 180,
+            "number": 20
+          },
+          {
+            "cardAttributeType": 0,
+            "cardId": "",
+            "cardPotentialUpgradeCount": "3",
+            "cardRarity": 5,
+            "characterId": "",
+            "groupId": "live_marathon_score_bonus-marathon_event-normal-005-chapter-01",
+            "marathonScoreQuantityUpPermilUp": 220,
+            "number": 21
+          },
+          {
+            "cardAttributeType": 0,
+            "cardId": "",
+            "cardPotentialUpgradeCount": "4",
+            "cardRarity": 5,
+            "characterId": "",
+            "groupId": "live_marathon_score_bonus-marathon_event-normal-005-chapter-01",
+            "marathonScoreQuantityUpPermilUp": 260,
+            "number": 22
+          },
+          {
+            "cardAttributeType": 0,
+            "cardId": "",
+            "cardPotentialUpgradeCount": "5",
+            "cardRarity": 5,
+            "characterId": "",
+            "groupId": "live_marathon_score_bonus-marathon_event-normal-005-chapter-01",
+            "marathonScoreQuantityUpPermilUp": 300,
+            "number": 23
+          }
+        ],
+        "marathonMiniGameMarathonScoreBonuses": [
+          {
+            "cardId": "card-00023-5-uniq-0085-00",
+            "cardPotentialUpgradeCount": "0",
+            "cardRarity": 0,
+            "groupId": "mini_game_marathon_score_bonus-marathon_event-normal-005-chapter-01",
+            "marathonScoreQuantityUpPermilUp": 200,
+            "number": 1
+          },
+          {
+            "cardId": "card-00037-5-uniq-0086-00",
+            "cardPotentialUpgradeCount": "0",
+            "cardRarity": 0,
+            "groupId": "mini_game_marathon_score_bonus-marathon_event-normal-005-chapter-01",
+            "marathonScoreQuantityUpPermilUp": 200,
+            "number": 2
+          },
+          {
+            "cardId": "card-03009-5-uniq-0088-00",
+            "cardPotentialUpgradeCount": "0",
+            "cardRarity": 0,
+            "groupId": "mini_game_marathon_score_bonus-marathon_event-normal-005-chapter-01",
+            "marathonScoreQuantityUpPermilUp": 200,
+            "number": 3
+          },
+          {
+            "cardId": "card-04012-5-uniq-0087-00",
+            "cardPotentialUpgradeCount": "0",
+            "cardRarity": 0,
+            "groupId": "mini_game_marathon_score_bonus-marathon_event-normal-005-chapter-01",
+            "marathonScoreQuantityUpPermilUp": 200,
+            "number": 4
+          }
+        ],
+        "marathonMiniGameMarathonScoreRates": [],
+        "marathonMusicHighestScoreRankingRankRewards": [],
+        "marathonMusicScoreBonuses": [],
+        "marathonScoreRankingRankRewards": [],
+        "marathonScoreRewards": [],
+        "marathonTotalMusicHighestScoreRankingRewards": [],
+        "missionGroupId": "mission_grp-marathon_event-normal-005-chapter-01",
+        "rankingRevealStartTime": "1791255600000",
+        "scoreIconAssetId": "event-pt-03"
+      }
+    ],
+    "tipsHintType": 2101
+  },
+  "missionGroupId": "",
+  "startTime": "1790650800000",
+  "type": 1,
+  "unlockConditionGroupId": "cd-marathon_event",
+  "viewConditionGroupId": ""
+}

@@ -1,0 +1,12 @@
+{
+  "eventId": "marathon_event-normal-002",
+  "marathonInfo": {
+    "marathonChapters": [
+      {
+        "id": "marathon_event-normal-002-chapter-01",
+        "scoreName": "イベントPt"
+      }
+    ]
+  },
+  "name": "スコアチャレンジイベント"
+}

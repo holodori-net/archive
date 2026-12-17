@@ -1,0 +1,12 @@
+{
+  "eventId": "marathon_event-normal-006",
+  "marathonInfo": {
+    "marathonChapters": [
+      {
+        "id": "marathon_event-normal-006-chapter-01",
+        "scoreName": "活动Pt"
+      }
+    ]
+  },
+  "name": "得分挑战活动"
+}
