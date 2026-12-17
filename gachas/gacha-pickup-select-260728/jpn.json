@@ -1,0 +1,20 @@
+{
+  "fixedSlotName": "★4以上確定枠",
+  "gachaButtons": [
+    {
+      "description": "",
+      "gachaButtonId": "gacha_button-gacha-pickup-select-260728-btn_01-stone",
+      "name": "1回引く"
+    },
+    {
+      "description": "★4以上1人確定！",
+      "gachaButtonId": "gacha_button-gacha-pickup-select-260728-btn_10-stone",
+      "name": "10回引く"
+    }
+  ],
+  "gachaId": "gacha-pickup-select-260728",
+  "name": "選べる！sunny summerバカンス！ガチャ",
+  "precaution": "",
+  "promotionSubText": "",
+  "promotionText": ""
+}

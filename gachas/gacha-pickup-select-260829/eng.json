@@ -1,0 +1,20 @@
+{
+  "fixedSlotName": "★4 Guaranteed or higher Slot",
+  "gachaButtons": [
+    {
+      "description": "",
+      "gachaButtonId": "gacha_button-gacha-pickup-select-260829-btn_01-stone",
+      "name": "1-Pull"
+    },
+    {
+      "description": "Guaranteed 1 ★4 or higher!",
+      "gachaButtonId": "gacha_button-gacha-pickup-select-260829-btn_10-stone",
+      "name": "10-Pulls"
+    }
+  ],
+  "gachaId": "gacha-pickup-select-260829",
+  "name": "Take your pick! Scorching Tropic Island Gacha",
+  "precaution": "",
+  "promotionSubText": "",
+  "promotionText": ""
+}

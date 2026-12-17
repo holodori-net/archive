@@ -1,0 +1,20 @@
+{
+  "fixedSlotName": "Slot Jaminan ★4 ke Atas",
+  "gachaButtons": [
+    {
+      "description": "",
+      "gachaButtonId": "gacha_button-gacha-pickup-select-260919-btn_01-stone",
+      "name": "Tarik 1x"
+    },
+    {
+      "description": "Garansi 1 ★4 atau lebih!",
+      "gachaButtonId": "gacha_button-gacha-pickup-select-260919-btn_10-stone",
+      "name": "Tarik 10x"
+    }
+  ],
+  "gachaId": "gacha-pickup-select-260919",
+  "name": "Bisa Dipilih! Gacha Perjalanan Penyegar Raga Pt.",
+  "precaution": "",
+  "promotionSubText": "",
+  "promotionText": ""
+}

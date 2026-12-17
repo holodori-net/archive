@@ -1,0 +1,96 @@
+{
+  "bgmAssetId": "",
+  "cardBonuses": [],
+  "cardIds": null,
+  "detailNoticeId": "notice-news-gacha-pickup-260728",
+  "endTime": "1786067999000",
+  "exchangeBoothGroupId": "exchange_booth_group-gacha-pickup-260728",
+  "fixedRarityProbabilities": null,
+  "gachaAnimationAssetId": "gacha_animation_movie-default-001",
+  "gachaAnimationGroupingId": "gacha_animation_grouping-select-001",
+  "gachaAnimationMovieGroupId": "gacha_animation_movie-default-001",
+  "gachaButtons": [
+    {
+      "bonusRewards": [
+        {
+          "quantity": "1",
+          "resourceId": "gacha_point-pickup-260728",
+          "resourceType": 18
+        }
+      ],
+      "consumptions": [
+        {
+          "quantity": "250",
+          "resourceId": "",
+          "resourceType": 1001
+        }
+      ],
+      "fixedRewardPickCount": 0,
+      "gachaButtonId": "gacha_button-gacha-pickup-select-260728-btn_01-stone",
+      "limitCount": 0,
+      "priority": 5,
+      "resetIntervalType": 0,
+      "totalRewardPickCount": 1
+    },
+    {
+      "bonusRewards": [
+        {
+          "quantity": "10",
+          "resourceId": "gacha_point-pickup-260728",
+          "resourceType": 18
+        }
+      ],
+      "consumptions": [
+        {
+          "quantity": "2500",
+          "resourceId": "",
+          "resourceType": 1001
+        }
+      ],
+      "fixedRewardPickCount": 1,
+      "gachaButtonId": "gacha_button-gacha-pickup-select-260728-btn_10-stone",
+      "limitCount": 0,
+      "priority": 6,
+      "resetIntervalType": 0,
+      "totalRewardPickCount": 10
+    }
+  ],
+  "gachaId": "gacha-pickup-select-260728",
+  "gachaPoint": {
+    "gachaPointId": "gacha_point-pickup-260728"
+  },
+  "iconAssetId": "pickup-select-260728",
+  "isDisplayPromotionPickupCardRandom": true,
+  "isEndTimeHidden": false,
+  "isPromotionPickupCardMovie": true,
+  "normalRarityProbabilities": null,
+  "pickupCardIds": [
+    "card-00012-5-uniq-0062-00",
+    "card-00021-5-uniq-0064-00",
+    "card-00022-5-uniq-0063-00",
+    "card-00026-5-uniq-0065-00",
+    "card-06002-5-uniq-0066-00"
+  ],
+  "probabilityStatus": "selection-required",
+  "promotionImageAssetId": "",
+  "promotionMovieAssetId": "",
+  "promotionPickupCardIds": [
+    "card-00012-5-uniq-0062-00",
+    "card-00021-5-uniq-0064-00",
+    "card-00022-5-uniq-0063-00",
+    "card-00026-5-uniq-0065-00",
+    "card-06002-5-uniq-0066-00"
+  ],
+  "selectableCardIds": [
+    "card-00012-5-uniq-0062-00",
+    "card-00021-5-uniq-0064-00",
+    "card-00022-5-uniq-0063-00",
+    "card-00026-5-uniq-0065-00",
+    "card-06002-5-uniq-0066-00"
+  ],
+  "selectableCardQuantity": 1,
+  "startTime": "1785204000000",
+  "termLimitedHours": 0,
+  "type": 2,
+  "unlockConditionGroupId": ""
+}

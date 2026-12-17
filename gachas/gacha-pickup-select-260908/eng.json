@@ -1,0 +1,20 @@
+{
+  "fixedSlotName": "★4 Guaranteed or higher Slot",
+  "gachaButtons": [
+    {
+      "description": "",
+      "gachaButtonId": "gacha_button-gacha-pickup-select-260908-btn_01-stone",
+      "name": "1-Pull"
+    },
+    {
+      "description": "Guaranteed 1 ★4 or higher!",
+      "gachaButtonId": "gacha_button-gacha-pickup-select-260908-btn_10-stone",
+      "name": "10-Pulls"
+    }
+  ],
+  "gachaId": "gacha-pickup-select-260908",
+  "name": "Take your pick! Secret Vacation Getaway Gacha",
+  "precaution": "",
+  "promotionSubText": "",
+  "promotionText": ""
+}

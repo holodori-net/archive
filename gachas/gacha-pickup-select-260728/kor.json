@@ -1,0 +1,20 @@
+{
+  "fixedSlotName": "★4 이상 확정 슬롯",
+  "gachaButtons": [
+    {
+      "description": "",
+      "gachaButtonId": "gacha_button-gacha-pickup-select-260728-btn_01-stone",
+      "name": "1회 뽑기"
+    },
+    {
+      "description": "★4 이상 1명 확정!",
+      "gachaButtonId": "gacha_button-gacha-pickup-select-260728-btn_10-stone",
+      "name": "10회 뽑기"
+    }
+  ],
+  "gachaId": "gacha-pickup-select-260728",
+  "name": "선택 가능! sunny summer 바캉스! 뽑기",
+  "precaution": "",
+  "promotionSubText": "",
+  "promotionText": ""
+}
