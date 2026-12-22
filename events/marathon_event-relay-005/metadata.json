@@ -341,7 +341,7 @@
             ]
           },
           {
-            "endRank": "25000",
+            "endRank": "20000",
             "groupId": "music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-01",
             "marathonRankingGradeId": "marathon_ranking_grade-silver",
             "musicId": "m0415",
@@ -354,7 +354,7 @@
             ]
           },
           {
-            "endRank": "50000",
+            "endRank": "30000",
             "groupId": "music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-01",
             "marathonRankingGradeId": "marathon_ranking_grade-bronze",
             "musicId": "m0415",
@@ -395,75 +395,7 @@
         ],
         "marathonScoreRankingRankRewards": [
           {
-            "endRank": "100000",
-            "groupId": "marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-01",
-            "marathonRankingGradeId": "marathon_ranking_grade-silver",
-            "rewards": [
-              {
-                "quantity": "250",
-                "resourceId": "",
-                "resourceType": 1001
-              },
-              {
-                "quantity": "1",
-                "resourceId": "emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-01-silver",
-                "resourceType": 11
-              }
-            ]
-          },
-          {
             "endRank": "10000",
-            "groupId": "marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-01",
-            "marathonRankingGradeId": "marathon_ranking_grade-platinum",
-            "rewards": [
-              {
-                "quantity": "500",
-                "resourceId": "",
-                "resourceType": 1001
-              },
-              {
-                "quantity": "1",
-                "resourceId": "emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-01-platinum",
-                "resourceType": 11
-              }
-            ]
-          },
-          {
-            "endRank": "1000",
-            "groupId": "marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-01",
-            "marathonRankingGradeId": "marathon_ranking_grade-dream",
-            "rewards": [
-              {
-                "quantity": "700",
-                "resourceId": "",
-                "resourceType": 1001
-              },
-              {
-                "quantity": "1",
-                "resourceId": "emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-01-dream",
-                "resourceType": 11
-              }
-            ]
-          },
-          {
-            "endRank": "200000",
-            "groupId": "marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-01",
-            "marathonRankingGradeId": "marathon_ranking_grade-bronze",
-            "rewards": [
-              {
-                "quantity": "150",
-                "resourceId": "",
-                "resourceType": 1001
-              },
-              {
-                "quantity": "1",
-                "resourceId": "emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-01-bronze",
-                "resourceType": 11
-              }
-            ]
-          },
-          {
-            "endRank": "50000",
             "groupId": "marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-01",
             "marathonRankingGradeId": "marathon_ranking_grade-gold",
             "rewards": [
@@ -480,7 +412,7 @@
             ]
           },
           {
-            "endRank": "5000",
+            "endRank": "1000",
             "groupId": "marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-01",
             "marathonRankingGradeId": "marathon_ranking_grade-diamond",
             "rewards": [
@@ -492,6 +424,74 @@
               {
                 "quantity": "1",
                 "resourceId": "emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-01-diamond",
+                "resourceType": 11
+              }
+            ]
+          },
+          {
+            "endRank": "25000",
+            "groupId": "marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-01",
+            "marathonRankingGradeId": "marathon_ranking_grade-silver",
+            "rewards": [
+              {
+                "quantity": "250",
+                "resourceId": "",
+                "resourceType": 1001
+              },
+              {
+                "quantity": "1",
+                "resourceId": "emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-01-silver",
+                "resourceType": 11
+              }
+            ]
+          },
+          {
+            "endRank": "50000",
+            "groupId": "marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-01",
+            "marathonRankingGradeId": "marathon_ranking_grade-bronze",
+            "rewards": [
+              {
+                "quantity": "150",
+                "resourceId": "",
+                "resourceType": 1001
+              },
+              {
+                "quantity": "1",
+                "resourceId": "emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-01-bronze",
+                "resourceType": 11
+              }
+            ]
+          },
+          {
+            "endRank": "5000",
+            "groupId": "marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-01",
+            "marathonRankingGradeId": "marathon_ranking_grade-platinum",
+            "rewards": [
+              {
+                "quantity": "500",
+                "resourceId": "",
+                "resourceType": 1001
+              },
+              {
+                "quantity": "1",
+                "resourceId": "emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-01-platinum",
+                "resourceType": 11
+              }
+            ]
+          },
+          {
+            "endRank": "500",
+            "groupId": "marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-01",
+            "marathonRankingGradeId": "marathon_ranking_grade-dream",
+            "rewards": [
+              {
+                "quantity": "700",
+                "resourceId": "",
+                "resourceType": 1001
+              },
+              {
+                "quantity": "1",
+                "resourceId": "emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-01-dream",
                 "resourceType": 11
               }
             ]
@@ -845,7 +845,7 @@
             ]
           },
           {
-            "endRank": "25000",
+            "endRank": "20000",
             "groupId": "music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-02",
             "marathonRankingGradeId": "marathon_ranking_grade-silver",
             "musicId": "m0418",
@@ -858,7 +858,7 @@
             ]
           },
           {
-            "endRank": "50000",
+            "endRank": "30000",
             "groupId": "music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-02",
             "marathonRankingGradeId": "marathon_ranking_grade-bronze",
             "musicId": "m0418",
@@ -899,75 +899,7 @@
         ],
         "marathonScoreRankingRankRewards": [
           {
-            "endRank": "100000",
-            "groupId": "marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-02",
-            "marathonRankingGradeId": "marathon_ranking_grade-silver",
-            "rewards": [
-              {
-                "quantity": "250",
-                "resourceId": "",
-                "resourceType": 1001
-              },
-              {
-                "quantity": "1",
-                "resourceId": "emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-02-silver",
-                "resourceType": 11
-              }
-            ]
-          },
-          {
             "endRank": "10000",
-            "groupId": "marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-02",
-            "marathonRankingGradeId": "marathon_ranking_grade-platinum",
-            "rewards": [
-              {
-                "quantity": "500",
-                "resourceId": "",
-                "resourceType": 1001
-              },
-              {
-                "quantity": "1",
-                "resourceId": "emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-02-platinum",
-                "resourceType": 11
-              }
-            ]
-          },
-          {
-            "endRank": "1000",
-            "groupId": "marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-02",
-            "marathonRankingGradeId": "marathon_ranking_grade-dream",
-            "rewards": [
-              {
-                "quantity": "700",
-                "resourceId": "",
-                "resourceType": 1001
-              },
-              {
-                "quantity": "1",
-                "resourceId": "emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-02-dream",
-                "resourceType": 11
-              }
-            ]
-          },
-          {
-            "endRank": "200000",
-            "groupId": "marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-02",
-            "marathonRankingGradeId": "marathon_ranking_grade-bronze",
-            "rewards": [
-              {
-                "quantity": "150",
-                "resourceId": "",
-                "resourceType": 1001
-              },
-              {
-                "quantity": "1",
-                "resourceId": "emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-02-bronze",
-                "resourceType": 11
-              }
-            ]
-          },
-          {
-            "endRank": "50000",
             "groupId": "marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-02",
             "marathonRankingGradeId": "marathon_ranking_grade-gold",
             "rewards": [
@@ -984,7 +916,7 @@
             ]
           },
           {
-            "endRank": "5000",
+            "endRank": "1000",
             "groupId": "marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-02",
             "marathonRankingGradeId": "marathon_ranking_grade-diamond",
             "rewards": [
@@ -996,6 +928,74 @@
               {
                 "quantity": "1",
                 "resourceId": "emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-02-diamond",
+                "resourceType": 11
+              }
+            ]
+          },
+          {
+            "endRank": "25000",
+            "groupId": "marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-02",
+            "marathonRankingGradeId": "marathon_ranking_grade-silver",
+            "rewards": [
+              {
+                "quantity": "250",
+                "resourceId": "",
+                "resourceType": 1001
+              },
+              {
+                "quantity": "1",
+                "resourceId": "emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-02-silver",
+                "resourceType": 11
+              }
+            ]
+          },
+          {
+            "endRank": "50000",
+            "groupId": "marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-02",
+            "marathonRankingGradeId": "marathon_ranking_grade-bronze",
+            "rewards": [
+              {
+                "quantity": "150",
+                "resourceId": "",
+                "resourceType": 1001
+              },
+              {
+                "quantity": "1",
+                "resourceId": "emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-02-bronze",
+                "resourceType": 11
+              }
+            ]
+          },
+          {
+            "endRank": "5000",
+            "groupId": "marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-02",
+            "marathonRankingGradeId": "marathon_ranking_grade-platinum",
+            "rewards": [
+              {
+                "quantity": "500",
+                "resourceId": "",
+                "resourceType": 1001
+              },
+              {
+                "quantity": "1",
+                "resourceId": "emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-02-platinum",
+                "resourceType": 11
+              }
+            ]
+          },
+          {
+            "endRank": "500",
+            "groupId": "marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-02",
+            "marathonRankingGradeId": "marathon_ranking_grade-dream",
+            "rewards": [
+              {
+                "quantity": "700",
+                "resourceId": "",
+                "resourceType": 1001
+              },
+              {
+                "quantity": "1",
+                "resourceId": "emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-02-dream",
                 "resourceType": 11
               }
             ]
@@ -1349,7 +1349,7 @@
             ]
           },
           {
-            "endRank": "25000",
+            "endRank": "20000",
             "groupId": "music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-03",
             "marathonRankingGradeId": "marathon_ranking_grade-silver",
             "musicId": "m0416",
@@ -1362,7 +1362,7 @@
             ]
           },
           {
-            "endRank": "50000",
+            "endRank": "30000",
             "groupId": "music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-03",
             "marathonRankingGradeId": "marathon_ranking_grade-bronze",
             "musicId": "m0416",
@@ -1403,75 +1403,7 @@
         ],
         "marathonScoreRankingRankRewards": [
           {
-            "endRank": "100000",
-            "groupId": "marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-03",
-            "marathonRankingGradeId": "marathon_ranking_grade-silver",
-            "rewards": [
-              {
-                "quantity": "250",
-                "resourceId": "",
-                "resourceType": 1001
-              },
-              {
-                "quantity": "1",
-                "resourceId": "emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-03-silver",
-                "resourceType": 11
-              }
-            ]
-          },
-          {
             "endRank": "10000",
-            "groupId": "marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-03",
-            "marathonRankingGradeId": "marathon_ranking_grade-platinum",
-            "rewards": [
-              {
-                "quantity": "500",
-                "resourceId": "",
-                "resourceType": 1001
-              },
-              {
-                "quantity": "1",
-                "resourceId": "emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-03-platinum",
-                "resourceType": 11
-              }
-            ]
-          },
-          {
-            "endRank": "1000",
-            "groupId": "marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-03",
-            "marathonRankingGradeId": "marathon_ranking_grade-dream",
-            "rewards": [
-              {
-                "quantity": "700",
-                "resourceId": "",
-                "resourceType": 1001
-              },
-              {
-                "quantity": "1",
-                "resourceId": "emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-03-dream",
-                "resourceType": 11
-              }
-            ]
-          },
-          {
-            "endRank": "200000",
-            "groupId": "marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-03",
-            "marathonRankingGradeId": "marathon_ranking_grade-bronze",
-            "rewards": [
-              {
-                "quantity": "150",
-                "resourceId": "",
-                "resourceType": 1001
-              },
-              {
-                "quantity": "1",
-                "resourceId": "emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-03-bronze",
-                "resourceType": 11
-              }
-            ]
-          },
-          {
-            "endRank": "50000",
             "groupId": "marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-03",
             "marathonRankingGradeId": "marathon_ranking_grade-gold",
             "rewards": [
@@ -1488,7 +1420,7 @@
             ]
           },
           {
-            "endRank": "5000",
+            "endRank": "1000",
             "groupId": "marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-03",
             "marathonRankingGradeId": "marathon_ranking_grade-diamond",
             "rewards": [
@@ -1500,6 +1432,74 @@
               {
                 "quantity": "1",
                 "resourceId": "emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-03-diamond",
+                "resourceType": 11
+              }
+            ]
+          },
+          {
+            "endRank": "25000",
+            "groupId": "marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-03",
+            "marathonRankingGradeId": "marathon_ranking_grade-silver",
+            "rewards": [
+              {
+                "quantity": "250",
+                "resourceId": "",
+                "resourceType": 1001
+              },
+              {
+                "quantity": "1",
+                "resourceId": "emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-03-silver",
+                "resourceType": 11
+              }
+            ]
+          },
+          {
+            "endRank": "50000",
+            "groupId": "marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-03",
+            "marathonRankingGradeId": "marathon_ranking_grade-bronze",
+            "rewards": [
+              {
+                "quantity": "150",
+                "resourceId": "",
+                "resourceType": 1001
+              },
+              {
+                "quantity": "1",
+                "resourceId": "emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-03-bronze",
+                "resourceType": 11
+              }
+            ]
+          },
+          {
+            "endRank": "5000",
+            "groupId": "marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-03",
+            "marathonRankingGradeId": "marathon_ranking_grade-platinum",
+            "rewards": [
+              {
+                "quantity": "500",
+                "resourceId": "",
+                "resourceType": 1001
+              },
+              {
+                "quantity": "1",
+                "resourceId": "emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-03-platinum",
+                "resourceType": 11
+              }
+            ]
+          },
+          {
+            "endRank": "500",
+            "groupId": "marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-03",
+            "marathonRankingGradeId": "marathon_ranking_grade-dream",
+            "rewards": [
+              {
+                "quantity": "700",
+                "resourceId": "",
+                "resourceType": 1001
+              },
+              {
+                "quantity": "1",
+                "resourceId": "emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-03-dream",
                 "resourceType": 11
               }
             ]
@@ -1853,7 +1853,7 @@
             ]
           },
           {
-            "endRank": "25000",
+            "endRank": "20000",
             "groupId": "music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-04",
             "marathonRankingGradeId": "marathon_ranking_grade-silver",
             "musicId": "m0417",
@@ -1866,7 +1866,7 @@
             ]
           },
           {
-            "endRank": "50000",
+            "endRank": "30000",
             "groupId": "music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-04",
             "marathonRankingGradeId": "marathon_ranking_grade-bronze",
             "musicId": "m0417",
@@ -1907,75 +1907,7 @@
         ],
         "marathonScoreRankingRankRewards": [
           {
-            "endRank": "100000",
-            "groupId": "marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-04",
-            "marathonRankingGradeId": "marathon_ranking_grade-silver",
-            "rewards": [
-              {
-                "quantity": "250",
-                "resourceId": "",
-                "resourceType": 1001
-              },
-              {
-                "quantity": "1",
-                "resourceId": "emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-04-silver",
-                "resourceType": 11
-              }
-            ]
-          },
-          {
             "endRank": "10000",
-            "groupId": "marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-04",
-            "marathonRankingGradeId": "marathon_ranking_grade-platinum",
-            "rewards": [
-              {
-                "quantity": "500",
-                "resourceId": "",
-                "resourceType": 1001
-              },
-              {
-                "quantity": "1",
-                "resourceId": "emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-04-platinum",
-                "resourceType": 11
-              }
-            ]
-          },
-          {
-            "endRank": "1000",
-            "groupId": "marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-04",
-            "marathonRankingGradeId": "marathon_ranking_grade-dream",
-            "rewards": [
-              {
-                "quantity": "700",
-                "resourceId": "",
-                "resourceType": 1001
-              },
-              {
-                "quantity": "1",
-                "resourceId": "emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-04-dream",
-                "resourceType": 11
-              }
-            ]
-          },
-          {
-            "endRank": "200000",
-            "groupId": "marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-04",
-            "marathonRankingGradeId": "marathon_ranking_grade-bronze",
-            "rewards": [
-              {
-                "quantity": "150",
-                "resourceId": "",
-                "resourceType": 1001
-              },
-              {
-                "quantity": "1",
-                "resourceId": "emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-04-bronze",
-                "resourceType": 11
-              }
-            ]
-          },
-          {
-            "endRank": "50000",
             "groupId": "marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-04",
             "marathonRankingGradeId": "marathon_ranking_grade-gold",
             "rewards": [
@@ -1992,7 +1924,7 @@
             ]
           },
           {
-            "endRank": "5000",
+            "endRank": "1000",
             "groupId": "marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-04",
             "marathonRankingGradeId": "marathon_ranking_grade-diamond",
             "rewards": [
@@ -2004,6 +1936,74 @@
               {
                 "quantity": "1",
                 "resourceId": "emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-04-diamond",
+                "resourceType": 11
+              }
+            ]
+          },
+          {
+            "endRank": "25000",
+            "groupId": "marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-04",
+            "marathonRankingGradeId": "marathon_ranking_grade-silver",
+            "rewards": [
+              {
+                "quantity": "250",
+                "resourceId": "",
+                "resourceType": 1001
+              },
+              {
+                "quantity": "1",
+                "resourceId": "emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-04-silver",
+                "resourceType": 11
+              }
+            ]
+          },
+          {
+            "endRank": "50000",
+            "groupId": "marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-04",
+            "marathonRankingGradeId": "marathon_ranking_grade-bronze",
+            "rewards": [
+              {
+                "quantity": "150",
+                "resourceId": "",
+                "resourceType": 1001
+              },
+              {
+                "quantity": "1",
+                "resourceId": "emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-04-bronze",
+                "resourceType": 11
+              }
+            ]
+          },
+          {
+            "endRank": "5000",
+            "groupId": "marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-04",
+            "marathonRankingGradeId": "marathon_ranking_grade-platinum",
+            "rewards": [
+              {
+                "quantity": "500",
+                "resourceId": "",
+                "resourceType": 1001
+              },
+              {
+                "quantity": "1",
+                "resourceId": "emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-04-platinum",
+                "resourceType": 11
+              }
+            ]
+          },
+          {
+            "endRank": "500",
+            "groupId": "marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-04",
+            "marathonRankingGradeId": "marathon_ranking_grade-dream",
+            "rewards": [
+              {
+                "quantity": "700",
+                "resourceId": "",
+                "resourceType": 1001
+              },
+              {
+                "quantity": "1",
+                "resourceId": "emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-04-dream",
                 "resourceType": 11
               }
             ]
