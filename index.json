@@ -12,7 +12,7 @@
     "gacha-pickup-normal-261216",
     "gacha-pickup-select-261216"
   ],
-  "databaseMasterVersion": "8e0305397f9ad3acf888aa1507b623efd9c64204d126e9fe6e8f8f7697f6e7d1",
+  "databaseMasterVersion": "7597b3a1a8d52c1fd64f2e68f1a24f4ca671a14455ce5f6cd1d260685648cf02",
   "events": {
     "event_mission-area03-release-260929": [
       "jpn",
@@ -398,7 +398,7 @@
     "gacha-pickup-select-261126",
     "gacha-pickup-select-261216"
   ],
-  "masterVersion": "8e0305397f9ad3acf888aa1507b623efd9c64204d126e9fe6e8f8f7697f6e7d1",
+  "masterVersion": "7597b3a1a8d52c1fd64f2e68f1a24f4ca671a14455ce5f6cd1d260685648cf02",
   "notices": {
     "notice-mal-list-confirmed": [
       "jpn",
