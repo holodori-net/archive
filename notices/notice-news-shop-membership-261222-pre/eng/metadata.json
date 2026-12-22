@@ -1,0 +1,15 @@
+{
+  "bannerAssetId": "img_banner_full_shop-membership-270101",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/fccc6cd80343fc7b738503043717dec3263cc17dc683753f149aed9abe385fac/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "daec400ca0d54a309f970d9d1ef7120ac5bd180639daec1c233f9011d918d7f2.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/2e27ffa01cc27aff185c047cd80072ef3c899f967fa8ccae5ba6f5e1d0c5bb7c.jpg"
+    }
+  ],
+  "startTime": "1797904800000",
+  "title": "[Notice] \"Emotes\" Added to Membership!",
+  "type": 4
+}
