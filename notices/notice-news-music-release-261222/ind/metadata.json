@@ -1,0 +1,19 @@
+{
+  "bannerAssetId": "img_banner_full_music-release-m0727",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/d54ee28d3622e372b65c4ddc09c95693bbbedba6886f87d3386f72350531081c/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "fda3297ac45d1f710802d1999ecbcc6c9dfcb582d768896da3c0663d643ffa6b.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/38e6ecabd59c7c1278499514a00a65b72476d4fe53c94e3a9b636584679786bf.jpg"
+    },
+    {
+      "path": "277d4aa722fa5f6adc791463e42441387a423bab3c19e1df1ae4c6d61fac6d90.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/287e12b44ea39e07a9e6a5df5c9156bb00ebd6b6f356ad08c0b89a4957146de3.jpg"
+    }
+  ],
+  "startTime": "1797940800000",
+  "title": "Lagu \"VOICE\" ditambah!",
+  "type": 5
+}

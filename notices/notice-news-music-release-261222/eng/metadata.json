@@ -1,0 +1,19 @@
+{
+  "bannerAssetId": "img_banner_full_music-release-m0727",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/d50d4269c6e2f7cbd645e27bf73cd1632a3ec9c16eefc493e5148fc5eb6c79a1/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "02e8cce3ed686efe41b7e5abee7adf6294cca59223a99100929402614d2d4662.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/37df9a70681435eadc1be0d04236f23248bc2e5775232def5b79a98ebe418b1b.jpg"
+    },
+    {
+      "path": "277d4aa722fa5f6adc791463e42441387a423bab3c19e1df1ae4c6d61fac6d90.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/f0623007db56c1261cfacb3b5034844bcb42f6805ab012bd2265ba81c4169c6a.jpg"
+    }
+  ],
+  "startTime": "1797940800000",
+  "title": "Song added: VOICE",
+  "type": 5
+}

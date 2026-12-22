@@ -1,0 +1,19 @@
+{
+  "bannerAssetId": "img_banner_full_music-release-m0727",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/761220618ac20dc209cf4a380f650964c850d8ee7817a18e1efadde622951e9a/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "6a09500a57da5b0a5d86b2278a94967f51fb268a3852735a48d7fcaf4b0c67dd.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/e119ef51b21c7681b0dfc1a61f8dac202340942b8edd55b989fbb1e78ba76f9b.jpg"
+    },
+    {
+      "path": "277d4aa722fa5f6adc791463e42441387a423bab3c19e1df1ae4c6d61fac6d90.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/215390c95c746dd99bff99aea2e7bebf39489668e029cb1846a47022ed767d6c.jpg"
+    }
+  ],
+  "startTime": "1797940800000",
+  "title": "新增樂曲「VOICE」！",
+  "type": 5
+}
