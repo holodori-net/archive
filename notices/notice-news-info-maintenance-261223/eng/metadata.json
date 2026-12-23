@@ -1,0 +1,15 @@
+{
+  "bannerAssetId": "img_banner_full_maintenance-info",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/f837b891962f33312c1c836b28773ab3a87fb6e2e680c4ebd3830887db39700e/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "31ae5548bf352b1060e66695e2f98798a6a4d5e947ce1b4ec2faa0ca4bf8e682.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/7edbd5d1fef133c9920679cd38c9d9d966da63454060abda056190d5071388dc.jpg"
+    }
+  ],
+  "startTime": "1798030800000",
+  "title": "Maintenance Notice",
+  "type": 4
+}

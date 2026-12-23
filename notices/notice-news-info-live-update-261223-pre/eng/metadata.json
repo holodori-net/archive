@@ -1,0 +1,39 @@
+{
+  "bannerAssetId": "img_banner_full_info-live-update-261225",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/979c2326756f01c05f03ccc31711ae3a0eded5f44213ac6d04c42688e87bc546/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "6f5065ecbf13fa02c85b40daabca37e42bbef6b07bd72217b3b93f76696723c8.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/766ab1e4431316807d894148f248428e046ab1ecc717f9aa0c39069b80c9da3e.jpg"
+    },
+    {
+      "path": "8a78ec7fc682281c33d89a4e73407e9ffe0c8d5e684686d7eb2c2a6ec0425294.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/0ed0655cf7dc60b17ee2661b2501dcb9f623c9510fa736881620c7819f4db06f.jpg"
+    },
+    {
+      "path": "c76edae776dcbd92d84009fac331ba01cc483ec90f8325ff8e402d1e0398900f.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/f17b8a6f02b5ec929a2ec1228cdbca7167fdbc1faa2384b224150a8a7356e667.jpg"
+    },
+    {
+      "path": "d896750960b211b2ca880f1d34ef9a1e433b97adad85f2e42e64209a492f1fee.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/f8df9151a48298b9d71cb07bd10c8c325d1c5c96e19bebb8b5fefb7dc10f1dd9.jpg"
+    },
+    {
+      "path": "ffc6fe353005d49853677fd05eddf5ceeb7ea3ac1b6c6c1a5e9d3701b9a2981d.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/81427644d1e8c91ab4395e937c91e6ec82cf4135377cbabdc039567210606719.jpg"
+    },
+    {
+      "path": "2f4bf26a7c928df72194927b5c06003b5077a5aa91f5eb06d4f7838f0c69f0de.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/443f0f81283a965eac715b4013fb0b32e8f81c6ef1bc6dea84685847015c95f6.jpg"
+    },
+    {
+      "path": "455093a35e0a9b4c13dc4e568ce125b429870502295b28ec84515d6e86f66574.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/b0aee28b19506a63f196b8e213b221dcc36be7152f1f1dffb6c7868e53b35d72.jpg"
+    }
+  ],
+  "startTime": "1798030800000",
+  "title": "[Notice] Major Rhythm Game Update!",
+  "type": 3
+}

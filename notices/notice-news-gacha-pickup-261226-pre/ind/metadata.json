@@ -1,0 +1,27 @@
+{
+  "bannerAssetId": "img_banner_full_gacha-pickup-261226",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/732de27f8053f816454b07c9bbfffd3fba4ef54bd489dc5fb5b384a50d0babcc/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "2aaa97af0e050d8afad57d38f7ef979ee12afd668837a66371ea6804d7e9ae7a.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/365e08f8116a42fefe2768372d9087526349b39291c88d0b072d8b51b78dbd57.jpg"
+    },
+    {
+      "path": "34fc6c0e027dd9592f163399bb181645484bcfadc7f5476a021ee0b5246326e2.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/ebb3a5c3b3e7134315f806c1d03087b93f71acf495f0d3b5d6fca680a2cb1071.jpg"
+    },
+    {
+      "path": "bf417bf9ad8072489382f73f37f2f44a91991ab2c93f3235b607e64654903eef.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/7e46c72cfbb2c80b254f5e5e1ee87e1c53926652b585ae1d9146cb01dc0f3462.jpg"
+    },
+    {
+      "path": "c202b772526847358e017bb688a4f858755455842b14c453f4db246fb3e7e7df.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/094d9176aadd130d224e2be18edba65d39ffdb1f7fb3728cced2ce5ef773395a.jpg"
+    }
+  ],
+  "startTime": "1798030800000",
+  "title": "[PENGUMUMAN] Gacha Panggung Sang Idol Dimulai!",
+  "type": 1
+}

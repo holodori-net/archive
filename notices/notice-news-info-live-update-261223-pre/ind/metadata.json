@@ -1,0 +1,39 @@
+{
+  "bannerAssetId": "img_banner_full_info-live-update-261225",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/dc6cae1d1a1892f3ab8195bb4b113005cf96034334c98a9c371c8d0fb046480c/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "190acdc540ae55d32517c6b244f565c1144ecbf7a6018baa138689f5b7d9583f.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/9d800db6030b42d201784c0103493b9d7cf2c8ad98fc2f81aeb05965b86d9e4f.jpg"
+    },
+    {
+      "path": "e1d9f1678aeba3bd54558c4b19bb3ed1d6681c4eb1c3e33eaadc080b1e174d61.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/8d4a0e1738fdac885cedf74a4f0b7f873f2413fd8a096ebfb53ddfaaee89d441.jpg"
+    },
+    {
+      "path": "c76edae776dcbd92d84009fac331ba01cc483ec90f8325ff8e402d1e0398900f.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/64ead37acc73a5acbf3bda10263d34f9d5939e6c0f82707119cebf9f9c702482.jpg"
+    },
+    {
+      "path": "d896750960b211b2ca880f1d34ef9a1e433b97adad85f2e42e64209a492f1fee.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/a6384b92a4bf81db2c69b03c5a011cd20cdd7b43090069a1f857a59b28f15a88.jpg"
+    },
+    {
+      "path": "ffc6fe353005d49853677fd05eddf5ceeb7ea3ac1b6c6c1a5e9d3701b9a2981d.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/cbbf0aa359bfd51bc7f32560e4935aa510ae36412df472906bf5ac93a45b6a72.jpg"
+    },
+    {
+      "path": "2f4bf26a7c928df72194927b5c06003b5077a5aa91f5eb06d4f7838f0c69f0de.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/32900dafcd0a9727eb1bbccbfdccaec39cfe47cba4a67ebcc9a02681f2746318.jpg"
+    },
+    {
+      "path": "455093a35e0a9b4c13dc4e568ce125b429870502295b28ec84515d6e86f66574.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/91e79522db54fa0e901abc26e0e172e5759d1ca1f555fbf178e36e44e1584dfc.jpg"
+    }
+  ],
+  "startTime": "1798030800000",
+  "title": "[PENGUMUMAN] Pembaruan besar Game Ritme!",
+  "type": 3
+}

@@ -14,7 +14,7 @@
     "gacha-pickup-normal-261216",
     "gacha-pickup-select-261216"
   ],
-  "databaseMasterVersion": "5e878cc3395e61b5778342c1a9bbf5c740e1159a64b245b0e921ac08577675e1",
+  "databaseMasterVersion": "9577810ac9131efe50030d579448e5ace34a99868db5fb075d6dffa41361c250",
   "events": {
     "event_mission-area03-release-260929": [
       "jpn",
@@ -414,7 +414,7 @@
     "gacha-pickup-select-261126",
     "gacha-pickup-select-261216"
   ],
-  "masterVersion": "5e878cc3395e61b5778342c1a9bbf5c740e1159a64b245b0e921ac08577675e1",
+  "masterVersion": "9577810ac9131efe50030d579448e5ace34a99868db5fb075d6dffa41361c250",
   "notices": {
     "notice-mal-list-confirmed": [
       "jpn",
@@ -505,6 +505,14 @@
       "chs"
     ],
     "notice-marathon_event-normal-011-pre": [
+      "jpn",
+      "eng",
+      "ind",
+      "kor",
+      "cht",
+      "chs"
+    ],
+    "notice-marathon_event-normal-012-pre": [
       "jpn",
       "eng",
       "ind",
@@ -800,6 +808,14 @@
       "cht",
       "chs"
     ],
+    "notice-news-gacha-pickup-261226-pre": [
+      "jpn",
+      "eng",
+      "ind",
+      "kor",
+      "cht",
+      "chs"
+    ],
     "notice-news-gift-gp_bestgame-261120": [
       "jpn",
       "eng",
@@ -824,6 +840,14 @@
       "cht",
       "chs"
     ],
+    "notice-news-info-live-update-261223-pre": [
+      "jpn",
+      "eng",
+      "ind",
+      "kor",
+      "cht",
+      "chs"
+    ],
     "notice-news-info-maintenance-261027": [
       "jpn",
       "eng",
@@ -833,6 +857,14 @@
       "chs"
     ],
     "notice-news-info-maintenance-261124": [
+      "jpn",
+      "eng",
+      "ind",
+      "kor",
+      "cht",
+      "chs"
+    ],
+    "notice-news-info-maintenance-261223": [
       "jpn",
       "eng",
       "ind",

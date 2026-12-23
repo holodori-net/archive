@@ -1,0 +1,27 @@
+{
+  "bannerAssetId": "img_banner_full_gacha-pickup-261226",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/50a546ea2cc0914c9b2e3108780d742d1cf6e213d1401dddb8bf08edf73e2893/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "731884ea810011c943525ae8a844ea9324a99702e9d3d82a736833b783badcf0.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/d6397c06f559652be7a82055ecbfc6abfea4d505ae773d16812c90743cc0249a.jpg"
+    },
+    {
+      "path": "34fc6c0e027dd9592f163399bb181645484bcfadc7f5476a021ee0b5246326e2.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/90b3fb4303fcb4f788711545b11191c9b213016e6ae1f239963098e202a79eff.jpg"
+    },
+    {
+      "path": "bf417bf9ad8072489382f73f37f2f44a91991ab2c93f3235b607e64654903eef.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/b8ba4c5f058bed5ab82103f101b491ce12e45605fb2a41359227bf0520849ad7.jpg"
+    },
+    {
+      "path": "c202b772526847358e017bb688a4f858755455842b14c453f4db246fb3e7e7df.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/bc80700434d97535ded4acd867fd153bb971904d888b3af7198f95d6ca4869f7.jpg"
+    }
+  ],
+  "startTime": "1798030800000",
+  "title": "【預告】唱歌跳舞♪Dreaming Idol轉蛋活動開始！",
+  "type": 1
+}

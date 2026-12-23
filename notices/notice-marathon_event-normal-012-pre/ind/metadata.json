@@ -1,0 +1,39 @@
+{
+  "bannerAssetId": "img_banner_full_marathon_event-normal-012",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/e42bfad54c5d7d2523db29b5cc004f54e2a0dc16f6794cce70239c3651fdc5af/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "50040189792921d0d1890ee6834db71e2d0725e0739142202deac39d3ab821da.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/10339afaed545c94217c107e7386a4a3b4d7dd58ce2d2dafd35dd786c178715e.jpg"
+    },
+    {
+      "path": "37293fb2b5ca00bed95edfcd2d24dba0ba846a268265724ad85571104c9b6a20.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/fa27248c178140a3cea7d872e3586d707d18c251a7850ede875d45da850f91a6.jpg"
+    },
+    {
+      "path": "21f13e5a08b22458bb9a95a929689f46d3f230522ceb84ec1e6f2b78fa85eece.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/3b8142067d30bead044ab6c0bc0eb708f0dbe104bcbb0e8c92f11d88b0555b2b.jpg"
+    },
+    {
+      "path": "dca181edfe1cc1dce499a7cc9f2d7a5f3826beb2ecf51fcfd88adc0100ff6323.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/4246a2d482f20f378dcb66fc8ad27b1786f1cc183fd028e51409c276e9a37763.jpg"
+    },
+    {
+      "path": "6d02754a372edaebe757bbc0e21eae0e0c6d844b03c564ffb60ade46b7e6e44f.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/203db426d3b12fd66b894b45bd3f600dc7b167820906118da29979fdace0256a.jpg"
+    },
+    {
+      "path": "3ef987cc0295d99b235e05cb866956fd12f1baaf1074e74452d9e4ccc7c26390.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/096660da8b171f31cc81179125cb03cc8cb72b7367c5be06b354c6251ee8a20e.jpg"
+    },
+    {
+      "path": "838b260cc70e5fe10be74fd3e919167b9a72ed1ef30693bbf72ac741b197b991.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/63027096662935f9bfee9422b4f404fd92058f06982cac862a56c01016f261e1.jpg"
+    }
+  ],
+  "startTime": "1798030800000",
+  "title": "[PENGUMUMAN] Event Tantangan Skor \"Gema Semangat, Penuh Warna-Warni\" Dimulai!",
+  "type": 2
+}

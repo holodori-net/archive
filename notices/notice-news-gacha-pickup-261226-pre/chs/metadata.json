@@ -1,0 +1,27 @@
+{
+  "bannerAssetId": "img_banner_full_gacha-pickup-261226",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/3fa17f1de66877e748500c1f443df897423027b3136731da61a4e7ac351c1df9/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "8f6c9e55f929c06e618b1ea92ee49c561110ff0aea82c1e25cbb28f03e592c2c.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/91e154860d4f76154fe2a34333ccc5d73f56a9b162cb2d03424923dc0668efb1.jpg"
+    },
+    {
+      "path": "34fc6c0e027dd9592f163399bb181645484bcfadc7f5476a021ee0b5246326e2.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/b130f8f7e42cea2ef5baf3923d00fe85e210ebcf191d7102cf9560bff121198b.jpg"
+    },
+    {
+      "path": "bf417bf9ad8072489382f73f37f2f44a91991ab2c93f3235b607e64654903eef.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/5251ff246d9349678fde185b87b0e94fdaae802d9d748b084289b8aedd393db3.jpg"
+    },
+    {
+      "path": "c202b772526847358e017bb688a4f858755455842b14c453f4db246fb3e7e7df.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/8ac0656a54feec22e56e750c4493803e1a6cb3942d304efec8ca78cde3d420ad.jpg"
+    }
+  ],
+  "startTime": "1798030800000",
+  "title": "【预告】唱吧跳吧♪Dreaming Idol扭蛋上线！",
+  "type": 1
+}

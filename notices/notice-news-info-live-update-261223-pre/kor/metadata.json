@@ -1,0 +1,39 @@
+{
+  "bannerAssetId": "img_banner_full_info-live-update-261225",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/67afea59764bfa9b7668bb6782cafde307d78917a378cfc3a310864bbf1e325c/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "bf8af769f342c3a4d527b65653d33772722195e9bafa47fe60c1c17f49e7a896.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/0e9ecce756071387b14e474d625a3d041786dcf68a8d5d663778481c583920a9.jpg"
+    },
+    {
+      "path": "bdf8d92d2063c02ebcde190a82f110dd1e34c1faacf3cc92f3a98e907b8a6acf.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/4bcdea38032f33eb82e6d54fcb63752e33e864b85da5965837bdfaba6f81d175.jpg"
+    },
+    {
+      "path": "c76edae776dcbd92d84009fac331ba01cc483ec90f8325ff8e402d1e0398900f.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/8b26708ee060801193be20e2513865530d963bd0423149cb22d1a62879ca0151.jpg"
+    },
+    {
+      "path": "d896750960b211b2ca880f1d34ef9a1e433b97adad85f2e42e64209a492f1fee.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/0595659665d132e3396ebb8ed6b671bce8aa33c066ee7207f86d3991896711d5.jpg"
+    },
+    {
+      "path": "ffc6fe353005d49853677fd05eddf5ceeb7ea3ac1b6c6c1a5e9d3701b9a2981d.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/d617adf186c32204340d04cb785b0d1a96567a7e0948f8e4ece93b5b13b20468.jpg"
+    },
+    {
+      "path": "2f4bf26a7c928df72194927b5c06003b5077a5aa91f5eb06d4f7838f0c69f0de.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/9800fe9eea716c13a18b304e54667ce5420896c6a6807db363239bcffb014126.jpg"
+    },
+    {
+      "path": "455093a35e0a9b4c13dc4e568ce125b429870502295b28ec84515d6e86f66574.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/091c6856daf058e9434da64e722fcf6d519bf3e634fb4ea5d9f6b71d36477613.jpg"
+    }
+  ],
+  "startTime": "1798030800000",
+  "title": "【예고】리듬 게임 대형 업데이트!",
+  "type": 3
+}

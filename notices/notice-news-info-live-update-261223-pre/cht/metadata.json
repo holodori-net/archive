@@ -1,0 +1,39 @@
+{
+  "bannerAssetId": "img_banner_full_info-live-update-261225",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/c23a74626f56df89035d8bca558951ab7f92293eb066aa0a4cb65aadded12f6a/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "64e9cb3ea692484a1ef0b8b02094acb23d2cba1035c0757126a7411a91ce47f4.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/f88e934da4f17f7140988ed8fe675d59b0b81477f2830268ca5ddc0423f4097c.jpg"
+    },
+    {
+      "path": "41888ffa7e9519b266fa2ff494d5f2ccb83d339260e8c79e60365c19c21e7aa7.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/f9573944d13bfce449cdf4a0d7e28362eed5f2a9f7b8e167a54ede59234256be.jpg"
+    },
+    {
+      "path": "c76edae776dcbd92d84009fac331ba01cc483ec90f8325ff8e402d1e0398900f.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/42df0e7cef638892cce8615187faaab34ca5619a7219ab523b1e4279f0adfbc8.jpg"
+    },
+    {
+      "path": "d896750960b211b2ca880f1d34ef9a1e433b97adad85f2e42e64209a492f1fee.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/fd9c434684434be17810ac07613108c7126501428b17dd4e6f95a371a838699d.jpg"
+    },
+    {
+      "path": "ffc6fe353005d49853677fd05eddf5ceeb7ea3ac1b6c6c1a5e9d3701b9a2981d.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/babe4dd0679b728ffaad4e295e877a1641b367c8a3de0b27e3ce297ca5a9f78c.jpg"
+    },
+    {
+      "path": "2f4bf26a7c928df72194927b5c06003b5077a5aa91f5eb06d4f7838f0c69f0de.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/b7cf33e9f0ebf0a2e6cab947e355f9d9b575146225f0addf046a82ea52486128.jpg"
+    },
+    {
+      "path": "455093a35e0a9b4c13dc4e568ce125b429870502295b28ec84515d6e86f66574.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/1e9dac224b17a1d2fb9653d17896654c1af69ee60b6751d0df192ce738b6be9e.jpg"
+    }
+  ],
+  "startTime": "1798030800000",
+  "title": "【預告】節奏遊戲重大更新！",
+  "type": 3
+}

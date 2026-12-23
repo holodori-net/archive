@@ -1,0 +1,27 @@
+{
+  "bannerAssetId": "img_banner_full_gacha-pickup-261226",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/9ef847d6e7eabebfc9a8f272190e900b584fb9fcccd0ebe7c7873f0cbfea576c/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "1f54bca16ba187f7c2f968e9bd7406e8b7c6ff80086ef710622f38b117ad732f.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/fa1e9d9e5edf4ab68cdcfa598e1722c573e7b89602a5f098c1ab19570d4c5e90.jpg"
+    },
+    {
+      "path": "34fc6c0e027dd9592f163399bb181645484bcfadc7f5476a021ee0b5246326e2.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/47d1df3506118137967d9475ba4d6aa6d9dbafb5cc4043432553a405d8421622.jpg"
+    },
+    {
+      "path": "bf417bf9ad8072489382f73f37f2f44a91991ab2c93f3235b607e64654903eef.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/8cac09cb7e4be3da7bcab33fd5c513ab53b02cdf78d62c2f134ff14299bf6127.jpg"
+    },
+    {
+      "path": "c202b772526847358e017bb688a4f858755455842b14c453f4db246fb3e7e7df.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/601e28a17f123fcd1c41edc986d83cd7c29df15e87dee41e6ba1d685cf364c91.jpg"
+    }
+  ],
+  "startTime": "1798030800000",
+  "title": "【予告】歌って踊って♪Dreaming Idolガチャ開催！",
+  "type": 1
+}

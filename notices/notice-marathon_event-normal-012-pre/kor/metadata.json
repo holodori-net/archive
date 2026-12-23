@@ -1,0 +1,39 @@
+{
+  "bannerAssetId": "img_banner_full_marathon_event-normal-012",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/4c1a8726ae5cd5484ffe8e121ba50dc88fd057b84dff912038791c988bf8d574/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "0deea6e2b8e9692878ae479652d0f355df7b22679adb8f7a195d56f4de97aba0.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/4fe798819c1d87540325cfb1e41b10f7ab4cb0fedea597a5e6dedea0ab8c0480.jpg"
+    },
+    {
+      "path": "59040ed622bfcd48c2afe9aadb4756a278d1217a968c394e26eaa664010ccb5b.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/92915c3d6cfc3311e267e843e92935ca4b30f03c0062f96d41e2387fad2f1dcf.jpg"
+    },
+    {
+      "path": "21f13e5a08b22458bb9a95a929689f46d3f230522ceb84ec1e6f2b78fa85eece.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/7ff8a364b04ccd2915222dc126f220957247f76aefd0bb8ddd77ed4f98de03a1.jpg"
+    },
+    {
+      "path": "b0231ecdac2fa40b34ce4243f8b93ca82cbc84b9386ae7846898cba21e3f7761.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/fe93a922cc3c011f282d8c28e225ae7a851273fb95380996bd4a734ef418c4e5.jpg"
+    },
+    {
+      "path": "f7995d4a4b78aab856ff3d14875959b96be9ba528739a1ceab6eda9bb3d401d6.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/9a7cc677b6d2d9c7ed53a2a05bf601fa8b13eb424d74b3a02d2856b14dcab3e3.jpg"
+    },
+    {
+      "path": "e8a9fe162d1cc051073adc8eee67c964a1b32dffc112918606dbf7e19d475176.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/6015cf2021434428ef75d4dd34398d588f7d674a8307a6825e6a42d709a6eab0.jpg"
+    },
+    {
+      "path": "fcf3ac9d0450de3199139260e95ab256bd646e14a4d3136a0745bbd625ba5738.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/5fad2e63b05c58503c57ecedf2189075669b9d1b270090a6f01019842b340a6c.jpg"
+    }
+  ],
+  "startTime": "1798030800000",
+  "title": "【예고】스코어 챌린지 이벤트「멈추지 않는 콜, 물드는 세계」 개최!",
+  "type": 2
+}

@@ -1,0 +1,39 @@
+{
+  "bannerAssetId": "img_banner_full_marathon_event-normal-012",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/33f1ba5bc86bb7c27a8d2e1ee183f165173713a65afc47d934590e85b51ea1ac/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "a0c4d71cde0381ef51f6aaf439c08d91fabcc34c082ac57909ca08554e5f8bf3.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/31c0de18848239c6f1b2ab8521e2e1853d9905e596efce89e587ad414eda9f3e.jpg"
+    },
+    {
+      "path": "e03f552b3b82156bbec8aa3c8f403b99e8fdbe04cdf2a78f1f23d183d3ecc948.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/813812de4f12196163437ccd0b21320270e790d5892380041c4722b439ab4803.jpg"
+    },
+    {
+      "path": "21f13e5a08b22458bb9a95a929689f46d3f230522ceb84ec1e6f2b78fa85eece.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/3499b74aafaa0c880e2faae921073b3c80b4fc708bb69309c53a9984ea50629c.jpg"
+    },
+    {
+      "path": "901de08e68c78b35988e9d7d38c5967176f3e8ad807e612221aa85d0ce9308e1.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/ec3e7dd082aa69f4bbbf480507a0f6dcad2950d4734fa0024703a65be280f5b4.jpg"
+    },
+    {
+      "path": "70d97f56d9903cfd29acbe1383ac9d9a40f34288b2c11cb57416851d31736286.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/63394efb58ce2d0da8f1481f8020dfb8221460a50094cdb371c0750775938c34.jpg"
+    },
+    {
+      "path": "7e1cc39ead033650d034e34aeb8e9dfa33fb5698eb065dc20f15a196f5822cba.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/0527352761a9ebc82df465a03e025a1e5d94ac266297aef697063fc26cd9a343.jpg"
+    },
+    {
+      "path": "3170fbee105f6634a99c0a1ad1c0203abb9f576f8a75ca277883287b28128df5.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/d01bbbe16a75046a9b4bda331d28ec22baadcb96c2da4834f50ee25be90efed4.jpg"
+    }
+  ],
+  "startTime": "1798030800000",
+  "title": "【預告】分數挑戰活動「喝采不止，繽紛的世界」開始！",
+  "type": 2
+}
