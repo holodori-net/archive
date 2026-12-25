@@ -1,0 +1,35 @@
+{
+  "bannerAssetId": "img_banner_full_update-info",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/1e4f574811f699f9d5aab27594c538792e8e89313d82c72ffcfbfd0c32abf8f0/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "511cd330cec58a2ec585ae58af6d159775ef52a590873d0f86f089695b524d3c.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/3249673db172ea9fd684902ba27f5599fee0d9732035b4742977da5dd111b509.jpg"
+    },
+    {
+      "path": "8a78ec7fc682281c33d89a4e73407e9ffe0c8d5e684686d7eb2c2a6ec0425294.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/0ed0655cf7dc60b17ee2661b2501dcb9f623c9510fa736881620c7819f4db06f.jpg"
+    },
+    {
+      "path": "c76edae776dcbd92d84009fac331ba01cc483ec90f8325ff8e402d1e0398900f.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/f17b8a6f02b5ec929a2ec1228cdbca7167fdbc1faa2384b224150a8a7356e667.jpg"
+    },
+    {
+      "path": "d896750960b211b2ca880f1d34ef9a1e433b97adad85f2e42e64209a492f1fee.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/f8df9151a48298b9d71cb07bd10c8c325d1c5c96e19bebb8b5fefb7dc10f1dd9.jpg"
+    },
+    {
+      "path": "ffc6fe353005d49853677fd05eddf5ceeb7ea3ac1b6c6c1a5e9d3701b9a2981d.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/81427644d1e8c91ab4395e937c91e6ec82cf4135377cbabdc039567210606719.jpg"
+    },
+    {
+      "path": "f4c275a041b3a19e84e9be9cf00fdea953231361f710d3263ad9df6b99593ce5.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/52f260804c9a8fd8e41c5aea3708aeb3bd3cec89462141ee996ef89df6a81ebe.jpg"
+    }
+  ],
+  "startTime": "1798146000000",
+  "title": "Ver.1.3.100 Update",
+  "type": 3
+}

@@ -1,0 +1,12 @@
+{
+  "backgroundAssetId": "img_marathon_event_normal_bg-012-01",
+  "endTime": "1799146799000",
+  "eventId": "marathon_event-normal-012",
+  "exchangeEndTime": "1799665199000",
+  "logoAssetId": "img_marathon_event_normal_logo-012-01",
+  "missionGroupId": "",
+  "startTime": "1798254000000",
+  "type": 1,
+  "unlockConditionGroupId": "cd-marathon_event",
+  "viewConditionGroupId": ""
+}
