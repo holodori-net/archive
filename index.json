@@ -16,7 +16,7 @@
     "gacha-pickup-normal-261216",
     "gacha-pickup-select-261216"
   ],
-  "databaseMasterVersion": "4b823f00b847209471388e80c30114731b1ce85172402d656d75bc446982cf61",
+  "databaseMasterVersion": "27dad9211b5e101b91546bfbb97ecc32c22ed6eddc1e8dcbbfd277795e07b9a0",
   "events": {
     "event_mission-anniv_half_comingup-261225": [
       "jpn",
@@ -432,7 +432,7 @@
     "gacha-pickup-select-261126",
     "gacha-pickup-select-261216"
   ],
-  "masterVersion": "4b823f00b847209471388e80c30114731b1ce85172402d656d75bc446982cf61",
+  "masterVersion": "27dad9211b5e101b91546bfbb97ecc32c22ed6eddc1e8dcbbfd277795e07b9a0",
   "notices": {
     "notice-mal-list-confirmed": [
       "jpn",
