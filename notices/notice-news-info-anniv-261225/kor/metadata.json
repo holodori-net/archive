@@ -1,0 +1,39 @@
+{
+  "bannerAssetId": "img_banner_full_info-anniv-261225",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/7ccdc7759803fd7594da3eb2d714fc30738cdd8f2824687e872319dbce961265/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "58e4975f329e48c9d2c01cf820e6a9b8b7f4c6361abeb365f633d64215aa27be.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/6ddb4613b12e8d123ab2aecba2835d2cb6e899f23105525000e7b15fe515efbf.jpg"
+    },
+    {
+      "path": "a41021034831fe43fbc37e658fa0080f67e35fb7a029ab03384998b4fde2a32a.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/18c30431d9f4cc2d2dbcc7768854713eda2348b0f3d2dc3b66226d5dc0648545.jpg"
+    },
+    {
+      "path": "12f7bf7626fbbe36538a0801c75d359a86cc170046b8a310bad48e08c0894d8f.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/a77cfe8112d4d6af8db0032ca4c8bd77f02f1c98b081d682801303059ce5f149.jpg"
+    },
+    {
+      "path": "dd9e2cc8edc44c44d82d2174f40aa5aff6dbb4019d078ff9e47d331b520b2de2.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/a709f69af33c27cd2b3fca4e8893f1ad62d67dfb95b053ee34e5d1fed9384bed.jpg"
+    },
+    {
+      "path": "fa758f4f37b2567e72f2d975cbc1c5f11978c9ab40a8bb9c34fe25c27b931f65.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/2b709f0d3b275a442a1928e7b9427469bc837d0df5e06ea50280d14640df396f.jpg"
+    },
+    {
+      "path": "2eb67e027cbb1fa36f6b7f29243bc12f8424d6981d834452f90a8cef80743ccc.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/f0d49cacc63f6196720fe0290ef94f2d6c02d813bf762f0c58aee6ad0d6f14a8.jpg"
+    },
+    {
+      "path": "085dc57c1bf9a401417bfa813ea0db724b982e9466899c91a724dffe142f0d17.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/564f57b876d374c67d226764ab0b8a8dbd0e797eaa69276ec40f2923390a4bfe.jpg"
+    }
+  ],
+  "startTime": "1798164000000",
+  "title": "다가오는 하프 애니버서리 기념 캠페인!",
+  "type": 4
+}

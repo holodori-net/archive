@@ -1,0 +1,19 @@
+{
+  "bannerAssetId": "img_banner_full_exchange-anniv-half-comingup-261225",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/62eae7144956fd2922bcc5b3abb8a1c1f025394f721355f1fbbcff278376cbb7/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "5d1078aa0bb579d523f7c9ce1fe650a22070765286fc3d0a2372f19a4b1a4b13.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/969c31774b4760de306e9d18a1fbfd3fa422bae95c569961363d414641557a25.jpg"
+    },
+    {
+      "path": "a4b24f1ecb5c96f3b5bd63631941d0b6b2b339ecabbc59a8b7ba10e214683059.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/fc82b97a4e4adb35a042e8c6e970423ffa1ca3469d599385eb25a7b8baa41dec.jpg"
+    }
+  ],
+  "startTime": "1798146000000",
+  "title": "A special Exchange to celebrate our upcoming Half-Anniversary is coming to NePoLaBo Mart!",
+  "type": 4
+}

@@ -1,0 +1,39 @@
+{
+  "bannerAssetId": "img_banner_full_info-anniv-261225",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/b32fb273f4adbfec2917bea2c7de40a6a5c9dfa82d036e663ddcb72b91f813b0/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "24609da52a2530e6d9ab7c05ed6adf74f86093fa44080d2b4f7aa6dc2813a7a1.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/7ff2d8fa1abc6436f2f879a7046a0c90e48c713b96cac9fb6a68547c25c7437e.jpg"
+    },
+    {
+      "path": "83613ff50f157285b175d9c6cfcf080b976a12e6e9265b94414b76cbe876fc09.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/2f78393bfe2996f22e72fb70a7711e1bae6d6858f98bd840b027f89820e0a867.jpg"
+    },
+    {
+      "path": "1dfb7d54044ed7f1fc20c64b4be5ae535af64c729de7679980048dd3b20a441b.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/7bb35c3d7428c5eb33a885d418447113ceb48504f04f0ea6ecf6046ab7be616e.jpg"
+    },
+    {
+      "path": "e1fe4743389b8ce2ec933f945d03c42233bf4c0a5546a38cc387758bd96d885e.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/b74eb0786c206837a17e0cb47f675653648a31bbc0a97eb0cc3073ba03860206.jpg"
+    },
+    {
+      "path": "61ea5ab60911a27539a07425bfc7eb16f805bfb72c9e284bab4b9f4c8d536352.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/b455f5eb81fa85698228269807060866ac45e581951c5d7397862c979ddad4d7.jpg"
+    },
+    {
+      "path": "4ec98e5b8af203b550e614eb1605b7c5e9305cb4ffccc317f1bb41589db26635.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/794e73edcdb049e8a1b3e3a873d24f9c0fad136185129ceaeec95e4c4089bf4f.jpg"
+    },
+    {
+      "path": "a0b64b5b2f1004a3b51e75a085c20d45528e79349825f7c92ee4239c47cf8bf9.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/bfa83345cb0534e6c5bcffda56c2c24d0c38522ea03ab656d541b8b25edb17d4.jpg"
+    }
+  ],
+  "startTime": "1798164000000",
+  "title": "迎接半週年紀念活動！",
+  "type": 4
+}

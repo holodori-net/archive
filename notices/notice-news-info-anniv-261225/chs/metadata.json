@@ -1,0 +1,39 @@
+{
+  "bannerAssetId": "img_banner_full_info-anniv-261225",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/b813658a090da139ff5eb1e30220c25cf588a2db4865ff06fa3f973a8015d449/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "7a5258b0cff164f30ce277c9e11155f50af909881bcbb74927c95714b29fca7d.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/2e1de0cbbb6af5a700a1256d7d756edbf6c9c2217545db71276f86b142f434b5.jpg"
+    },
+    {
+      "path": "c3417e942dc638fa250fd4e520e0678c0639548f2e135c45da630a28f6c845fd.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/526f0e04e58c818db572d56f22361bfd38200875234bacc92567278ff7f30b30.jpg"
+    },
+    {
+      "path": "a44741ae69ac093fdd41273c800eb0daecc2052446e234cca95f5c5a3fa3e373.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/bef27a938edc7f82ee4e9d65d1eabd319f5b8ef11f5a02bfddf0460dee42d805.jpg"
+    },
+    {
+      "path": "07699899301631bc6a5e37668c7aa4b4508411dc42932c8c6b2340b820f2c790.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/1f1f010fb479fbd070425e065f9dbab8bb2149d5a982a4d2accb4ce84cad39b0.jpg"
+    },
+    {
+      "path": "b0e4333be357fc739fb3a9e74998a8aadda6dc26ccee8a581c70885a7f4ba3b5.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/5c986d478dcfcac7fa9ed459ecb7188f4c9542bc850e9c1e4d7bdd6b9fe2893d.jpg"
+    },
+    {
+      "path": "66e55a9501edb231be4a18655101637bbc594f93259fa823b1734c99db58bf6f.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/f7435706f27ce2c59685e07cda855ef6c7f343f273b64d17f089202b0307836d.jpg"
+    },
+    {
+      "path": "aadec48761507e6db1b0b1a1dad0c69f8e122daa4f8a0bf281c65168eb861285.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/fa1d5cb658a9d23735001134fe95953a180ae4700a1a2a1989b2ab7e3e9c51d6.jpg"
+    }
+  ],
+  "startTime": "1798164000000",
+  "title": "预热半周年纪念活动！",
+  "type": 4
+}

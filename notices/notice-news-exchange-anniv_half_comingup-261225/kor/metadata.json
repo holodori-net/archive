@@ -1,0 +1,19 @@
+{
+  "bannerAssetId": "img_banner_full_exchange-anniv-half-comingup-261225",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/6b33e4bf892cfd47f58642adf289a26c01826be8810bba8804fc46acdd738499/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "fa758f4f37b2567e72f2d975cbc1c5f11978c9ab40a8bb9c34fe25c27b931f65.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/2b709f0d3b275a442a1928e7b9427469bc837d0df5e06ea50280d14640df396f.jpg"
+    },
+    {
+      "path": "a4b24f1ecb5c96f3b5bd63631941d0b6b2b339ecabbc59a8b7ba10e214683059.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/506ddc4b87f4d70ac5993ea8f1337940bf45641dfe9b772393b43e2b6ffdca62.jpg"
+    }
+  ],
+  "startTime": "1798146000000",
+  "title": "다가오는 하프 애니버서리를 기념한 교환소가 「네포라보 마트」에 등장!",
+  "type": 4
+}

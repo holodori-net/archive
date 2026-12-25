@@ -1,0 +1,39 @@
+{
+  "bannerAssetId": "img_banner_full_info-anniv-261225",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/bb8b275b07fe80a4350d9fc9162bf525294f5af5df7ebba0abf8b76658bc073b/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "3a98c9fd1d67dbef448f4600a5bea15b326a2a60a903873b6663f410a748e6b3.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/e60781bc20d5677344a6a042fafdcabd6909bbe43e1f759c64071b0207c4abbf.jpg"
+    },
+    {
+      "path": "6ee2cf2b281d197f159a8c1d2b2a2fa8ca4f112f1d58be953f716ec6748c54a6.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/d5fafa47b3eede62b4bac8c7b280fa7c6b13fb1e4d2bc93740c45bc6e9c71dcc.jpg"
+    },
+    {
+      "path": "07403a9582cc521cc08f65535d031a0e7782a5bdcae793a802cbb8e784abe541.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/597111fbde3d2ed8e5cc2b24e0e32a339009d793b0a988ccb8d4eea0486b707d.jpg"
+    },
+    {
+      "path": "2b283b9e61ca3a5beab5932f1153240f7ec9636243221fd13b706ef439bc83d6.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/4e1c0c548a1491b1f3ede5b4a3d9030632adaa2dcde174dd878efb4230649a90.jpg"
+    },
+    {
+      "path": "5d1078aa0bb579d523f7c9ce1fe650a22070765286fc3d0a2372f19a4b1a4b13.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/969c31774b4760de306e9d18a1fbfd3fa422bae95c569961363d414641557a25.jpg"
+    },
+    {
+      "path": "bdd1fdeb0ae3edbb0915b4d09e9ecd34680e8b00821ff6bafce8d7b6e512b880.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/831ac5f6c69a707faf3fc74ee11c81e49360b274157fe18c1ff62ed161500b51.jpg"
+    },
+    {
+      "path": "049ab590d709f5ddcda3155a3730ca37d6e546f8c8fab893e5272228b73eb7b5.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/466e2eb4dbf7fd75beeb0c3aec2f1d68ec06185bf606b3442665b979c62aaaeb.jpg"
+    }
+  ],
+  "startTime": "1798164000000",
+  "title": "Half-Anniversary Soon! Campaign!",
+  "type": 4
+}

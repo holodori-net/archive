@@ -1,0 +1,39 @@
+{
+  "bannerAssetId": "img_banner_full_info-anniv-261225",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/7c9ca22cad1d5269cd0ef3599f13244eeee4dbe2a84fbfa8252ec46895d05566/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "fd98c3aa4e12fa29924916e6ebd9de61891c786c89e85e0fc46379537c766710.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/ae6c12414be20606c42ca0129db4eee46da8ea2a9f1e64aa7725c7a82919f084.jpg"
+    },
+    {
+      "path": "8b9fb589a6dddb2ac9a95812b7f675ae7dd03fd83614971a593f44c86db3e7fd.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/d649e78780f56ff0cb3ccb5bf9f615393d3b44fc64832d1dbd8f4c9b285e7a49.jpg"
+    },
+    {
+      "path": "e78e76394353d85b4af234797f5e3ba5fe9122c53b6782f1be044844c1f372aa.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/73a63259b68d2faf52f15402f08d27422f8afbdc8e59c39616532658f3280fb2.jpg"
+    },
+    {
+      "path": "dc9d7fe217acb7123936fee4d8c4e439c1bd7fefae0bf738dd1dfe8a9d77a3f0.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/6c04109ec8ec391755be6881509d94e83a623b843574096b99728ebf2dcb067a.jpg"
+    },
+    {
+      "path": "dbb0bee6e79af037dcd8b1c4be8afe1cb7d8aacef059807b7c14b0e53481f634.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/4716c144b517db30cc7d634bbd7d7a65e783ad92090f3c8397336a18673d4bb4.jpg"
+    },
+    {
+      "path": "651863f91e7eddbe8f89b59597cba90b956ac7239e94d16d1009d0ad213d17e3.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/372f0d4fd5eaa707227b74b8e682ca8cab79ab7306fbbf157e82de13f26d3e34.jpg"
+    },
+    {
+      "path": "f50bb7793e9c986887e8cc7d310419baea396ee5922950a5b1e35fa8c4f678f4.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/4ca18918bc5117e305f7f94a65bbc18ee9c4c1ecd6d574a1657f8a7e9ed0958c.jpg"
+    }
+  ],
+  "startTime": "1798164000000",
+  "title": "Campaign Perayaan Menjelang Half-Anniversary Hadir!",
+  "type": 4
+}
