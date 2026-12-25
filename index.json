@@ -1,10 +1,12 @@
 {
   "app": {
-    "versionCode": 1795686214,
-    "versionName": "1.3.1"
+    "versionCode": 1797480488,
+    "versionName": "1.3.100"
   },
   "currentEventIds": [
+    "event_mission-anniv_half_comingup-261225",
     "event_mission-beginner_mission",
+    "marathon_event-normal-012",
     "marathon_event-relay-005"
   ],
   "currentGachaIds": [
@@ -16,6 +18,14 @@
   ],
   "databaseMasterVersion": "9577810ac9131efe50030d579448e5ace34a99868db5fb075d6dffa41361c250",
   "events": {
+    "event_mission-anniv_half_comingup-261225": [
+      "jpn",
+      "eng",
+      "ind",
+      "kor",
+      "cht",
+      "chs"
+    ],
     "event_mission-area03-release-260929": [
       "jpn",
       "eng",
@@ -145,6 +155,14 @@
       "chs"
     ],
     "marathon_event-normal-011": [
+      "jpn",
+      "eng",
+      "ind",
+      "kor",
+      "cht",
+      "chs"
+    ],
+    "marathon_event-normal-012": [
       "jpn",
       "eng",
       "ind",
@@ -414,7 +432,7 @@
     "gacha-pickup-select-261126",
     "gacha-pickup-select-261216"
   ],
-  "masterVersion": "9577810ac9131efe50030d579448e5ace34a99868db5fb075d6dffa41361c250",
+  "masterVersion": "4b823f00b847209471388e80c30114731b1ce85172402d656d75bc446982cf61",
   "notices": {
     "notice-mal-list-confirmed": [
       "jpn",
@@ -624,6 +642,14 @@
       "cht",
       "chs"
     ],
+    "notice-news-exchange-anniv_half_comingup-261225": [
+      "jpn",
+      "eng",
+      "ind",
+      "kor",
+      "cht",
+      "chs"
+    ],
     "notice-news-gacha-beginner-select-001": [
       "jpn",
       "eng",
@@ -824,6 +850,22 @@
       "cht",
       "chs"
     ],
+    "notice-news-info-anniv-261225": [
+      "jpn",
+      "eng",
+      "ind",
+      "kor",
+      "cht",
+      "chs"
+    ],
+    "notice-news-info-area_clear_cp-261225": [
+      "jpn",
+      "eng",
+      "ind",
+      "kor",
+      "cht",
+      "chs"
+    ],
     "notice-news-info-creative-chart-01": [
       "jpn",
       "eng",
@@ -841,6 +883,14 @@
       "chs"
     ],
     "notice-news-info-live-update-261223-pre": [
+      "jpn",
+      "eng",
+      "ind",
+      "kor",
+      "cht",
+      "chs"
+    ],
+    "notice-news-info-live-update-261225": [
       "jpn",
       "eng",
       "ind",
@@ -992,6 +1042,14 @@
       "cht",
       "chs"
     ],
+    "notice-news-info-update-261225": [
+      "jpn",
+      "eng",
+      "ind",
+      "kor",
+      "cht",
+      "chs"
+    ],
     "notice-news-info-update-area03": [
       "jpn",
       "eng",
@@ -1001,6 +1059,14 @@
       "chs"
     ],
     "notice-news-info-update-chase": [
+      "jpn",
+      "eng",
+      "ind",
+      "kor",
+      "cht",
+      "chs"
+    ],
+    "notice-news-info-year_end_support-261225": [
       "jpn",
       "eng",
       "ind",
@@ -1032,6 +1098,14 @@
       "cht",
       "chs"
     ],
+    "notice-news-login_bonus-event-261225": [
+      "jpn",
+      "eng",
+      "ind",
+      "kor",
+      "cht",
+      "chs"
+    ],
     "notice-news-minigame-shogi-261124-pre": [
       "jpn",
       "eng",
@@ -1041,6 +1115,14 @@
       "chs"
     ],
     "notice-news-minigame-shogi-261125": [
+      "jpn",
+      "eng",
+      "ind",
+      "kor",
+      "cht",
+      "chs"
+    ],
+    "notice-news-mission-anniv_half_comingup-261225": [
       "jpn",
       "eng",
       "ind",
