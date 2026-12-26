@@ -1,4 +1,12 @@
 {
   "eventId": "marathon_event-normal-012",
+  "marathonInfo": {
+    "marathonChapters": [
+      {
+        "id": "marathon_event-normal-012-chapter-01",
+        "scoreName": "活動Pt"
+      }
+    ]
+  },
   "name": "分數挑戰活動"
 }

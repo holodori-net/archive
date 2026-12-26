@@ -1,0 +1,39 @@
+{
+  "bannerAssetId": "img_banner_full_marathon_event-normal-012",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/6ddc2dd152279223d9f3587a310f6bc2b63643b55b5b0a7830f60bfe44ac529b/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "a967f0d27e31313d0f364f48150a397bc852ff501ec481729ec94358237dbe8c.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/b49dc8f1217cb6494556055b79ae4802494ab14f29ab974b9a74710b2d3aed12.jpg"
+    },
+    {
+      "path": "ed6635d944137e736b024f391498551d7188561d8bd6cc8dc59bd72690f2bf92.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/f51e020a7e221c54bb594a4390aae5da01a22584fc65092c679561f913a401ce.jpg"
+    },
+    {
+      "path": "21f13e5a08b22458bb9a95a929689f46d3f230522ceb84ec1e6f2b78fa85eece.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/90a5c46c8d861f00398f33a2c2d230a49081456ee8a30dd73f713637676f595d.jpg"
+    },
+    {
+      "path": "c7b12507c6b6e5a7ddf31e034cea46afe8bf2b49a9a314d008441bff79684821.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/0b2efca66576832be16e71a15c6fc3048e992d6fad4cb51f006c18cd30489fc0.jpg"
+    },
+    {
+      "path": "5a9c14feba6bb7e3c5458974a576c08c4aaac27cfe0227548473df919ca98943.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/33e4ce1a72e84cebf91386531d719f317c063324c2cec3680b82e8ca1d452f2b.jpg"
+    },
+    {
+      "path": "cca4268d1813f27ee4500ca9ee92f8430d37f9c1628fb8295cf48b8346a0f853.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/24d1f44e36af8403151044059f5f1bdaf84488d2cff44d0333afbe8e25c82549.jpg"
+    },
+    {
+      "path": "318abf857db6a5bfd1e10dbb13f417a6ed9a3b7ffc16f40dbe24e654701c171c.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/36daf72c7701dfd0d650f01a0485cb338ece14aa8395766b42f637b57dbcc99d.jpg"
+    }
+  ],
+  "startTime": "1798254000000",
+  "title": "スコアチャレンジイベント「止まらないコール、色づく世界」開催！",
+  "type": 2
+}
