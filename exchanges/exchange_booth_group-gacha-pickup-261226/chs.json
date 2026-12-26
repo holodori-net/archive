@@ -1,0 +1,30 @@
+{
+  "booths": [
+    {
+      "id": "exchange_booth-gacha-pickup-261226",
+      "items": [
+        {
+          "boothItemId": "exchange_booth_fixed_item-gacha-pickup-261226-001",
+          "boothItemType": 2,
+          "description": "",
+          "name": ""
+        },
+        {
+          "boothItemId": "exchange_booth_fixed_item-gacha-pickup-261226-002",
+          "boothItemType": 2,
+          "description": "",
+          "name": ""
+        },
+        {
+          "boothItemId": "exchange_booth_fixed_item-gacha-pickup-261226-003",
+          "boothItemType": 2,
+          "description": "",
+          "name": ""
+        }
+      ],
+      "name": "唱吧跳吧♪Dreaming Idol扭蛋Pt兑换所"
+    }
+  ],
+  "id": "exchange_booth_group-gacha-pickup-261226",
+  "name": "唱吧跳吧♪Dreaming Idol扭蛋Pt兑换所"
+}

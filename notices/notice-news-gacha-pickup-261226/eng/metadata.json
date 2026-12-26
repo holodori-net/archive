@@ -1,0 +1,27 @@
+{
+  "bannerAssetId": "img_banner_full_gacha-pickup-261226",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/871fff26aaff932a489b4718b68bf704814ba13311671489a6a7625ced786de5/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "e6aedc02b000093b6d30bf385ab84620d947b786a3dcd8f4baca1bae49338985.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/63e0f76c2bb75961c9732d4b7e310918092682491eaf630453dc1055c2bfc66c.jpg"
+    },
+    {
+      "path": "34fc6c0e027dd9592f163399bb181645484bcfadc7f5476a021ee0b5246326e2.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/ababf26dd6191aeb68f32107f2c40b440aa7445caf77bb1bacf2663491177626.jpg"
+    },
+    {
+      "path": "bf417bf9ad8072489382f73f37f2f44a91991ab2c93f3235b607e64654903eef.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/a55cbd81bba1b196e35b9044766c2a8d86979d3851d2c86a5253921488f1d298.jpg"
+    },
+    {
+      "path": "c202b772526847358e017bb688a4f858755455842b14c453f4db246fb3e7e7df.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/65437827f7cbeae4fba9a3739dd642176a7dd06c5172f4112b32fc8863a9db9a.jpg"
+    }
+  ],
+  "startTime": "1798250400000",
+  "title": "\"Starlet's Idol Dreams Gacha\" now underway!",
+  "type": 1
+}

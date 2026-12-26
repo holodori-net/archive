@@ -1,0 +1,15 @@
+{
+  "fixedSlotName": "Slot Jaminan ★4 ke Atas",
+  "gachaButtons": [
+    {
+      "description": "Garansi 1 ★4 atau lebih!",
+      "gachaButtonId": "gacha_button-gacha-daily-free10-261226-btn_10-free_01",
+      "name": "Gratis Tarik 10x (Ke-1)"
+    }
+  ],
+  "gachaId": "gacha-daily-free10-261226",
+  "name": "Perayaan Penayangan Iklan!\n10 Hari Berturut-turut! Gacha 10x Gratis\n",
+  "precaution": "■ Penting\n・Hanya sebagian Member yang akan muncul. Pastikan untuk selalu memeriksa Drop Rate.\n・Persentasi kemunculan Member dalam Gacha berbeda-beda untuk setiap Member.\n・Member yang didapatkan untuk pertama kali akan berada dalam kondisi Lv1.\n・Member yang didapatkan dari gacha ini dapat berupa duplikat.\n・Jika mendapatkan Member duplikat, maka akan dikonversi menjadi Mekar Pt member yang bersangkutan.\n・Jika mendapatkan Member tertentu, Pemain akan mendapatkan Outfit Live dan Outfit Taman secara bersamaan.\n・Isi Gacha ini dapat berubah sewaktu-waktu tanpa pemberitahuan sebelumnya.\n\n▼Tentang Sistem Gacha\n(1) Setiap penarikan Gacha berdasarkan Drop Rate.\n(2) Setiap kali melakukan Gacha, penarikan dinilai sesuai Drop Rate tanpa dipengaruhi hasil sebelumnya.\n・\"Tarik 10x\" dijamin akan mendapatkan 1 Member ★4 atau lebih. Drop Rate pada slot jaminan Member ★4 atau lebih mengikuti daftar \"Slot Jaminan ★4 ke Atas\".\n・Drop Rate selain \"Slot Jaminan ★4 ke Atas\" (1 kali dalam 10 tarikan) akan mengikuti daftar \"Standar\".\n・Drop Rate berbeda-beda untuk setiap Member.\n・Drop Rate ditampikan hingga 5 angka desimal, sehingga totalnya mungkin tidak mencapai tepat 100%.\n・Koneksi server yang tidak stabil dapat menyebabkan animasi Gacha terlewati atau tidak tampil dengan benar. Meskipun begitu, Member yang didapatkan tetap tersimpan dengan aman.\n・Riwayat untuk setiap Gacha dapat diperiksa melalui \"Log Gacha\".\n\n▼Tentang Holosticker\nHolosticker dapat ditukarkan dengan berbagai item di [Toko] → [Penukaran Holosticker].\n\n▽Cara Mendapatkan dan Jumlah Perolehan Holosticker\n・Mendapatkan Member ★3 yang sudah Mekar sempurna: 1 Stiker\n・Mendapatkan Member ★4 yang sudah Mekar sempurna: 20 Stiker\n*Kondisi ini juga berlaku jika mendapatkan Member ★3 atau ★4 yang telah memiliki Mekar Pt yang cukup untuk Mekar sempurna.\n\n▼Tentang Holosticker Spesial\nHolosticker Spesial dapat ditukar dengan berbagai item di [Toko] → [Penukaran Holosticker Spesial].\n\n▽Cara Mendapatkan dan Jumlah Perolehan Holosticker Spesial\n・Mendapatkan Member ★5: 30 Stiker\n・Mendapatkan Member ★5 yang sudah Mekar sempurna: 100 Stiker\n*Jika Member ★5 yang didapatkan sudah Mekar sempurna, bisa mendapatkan total 130 Stiker.\n*Kondisi ini juga berlaku jika mendapatkan Member ★5 yang telah memiliki Mekar Pt yang cukup untuk Mekar sempurna.",
+  "promotionSubText": "",
+  "promotionText": "Gratis hingga 100x Tarikan!"
+}
