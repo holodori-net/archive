@@ -13,8 +13,11 @@
     "gacha-common-normal-001",
     "gacha-common-ticket_r4-001",
     "gacha-common-ticket_r5-001",
-    "gacha-pickup-normal-261216",
-    "gacha-pickup-select-261216"
+    "gacha-daily-free10-261226",
+    "gacha-fixed-261226",
+    "gacha-member-select-261226",
+    "gacha-pickup-normal-261226",
+    "gacha-pickup-select-261226"
   ],
   "databaseMasterVersion": "e1f7d7f19a6cc36e13041897ce84db12594d1fb9647231d0dad466cbd3f37975",
   "events": {
@@ -220,6 +223,14 @@
       "cht",
       "chs"
     ],
+    "exchange_booth_group-gacha-member-261226": [
+      "jpn",
+      "eng",
+      "ind",
+      "kor",
+      "cht",
+      "chs"
+    ],
     "exchange_booth_group-gacha-pickup-260929": [
       "jpn",
       "eng",
@@ -292,6 +303,14 @@
       "cht",
       "chs"
     ],
+    "exchange_booth_group-gacha-pickup-261226": [
+      "jpn",
+      "eng",
+      "ind",
+      "kor",
+      "cht",
+      "chs"
+    ],
     "exchange_booth_group-marathon_event-normal-007": [
       "jpn",
       "eng",
@@ -332,6 +351,14 @@
       "cht",
       "chs"
     ],
+    "exchange_booth_group-marathon_event-normal-012": [
+      "jpn",
+      "eng",
+      "ind",
+      "kor",
+      "cht",
+      "chs"
+    ],
     "exchange_booth_group-marathon_event-relay-003": [
       "jpn",
       "eng",
@@ -359,6 +386,13 @@
   },
   "groups": [
     {
+      "gachaGroupId": "gacha_group-daily-free10-261226",
+      "gachaIds": [
+        "gacha-daily-free10-261226"
+      ],
+      "iconAssetId": "daily-free10-261226"
+    },
+    {
       "gachaGroupId": "gacha_group-common-ticket_r5-001",
       "gachaIds": [
         "gacha-common-ticket_r5-001"
@@ -373,18 +407,32 @@
       "iconAssetId": "common-ticket_r4-001"
     },
     {
-      "gachaGroupId": "gacha_group-pickup-select-261216",
+      "gachaGroupId": "gacha_group-pickup-select-261226",
       "gachaIds": [
-        "gacha-pickup-select-261216"
+        "gacha-pickup-select-261226"
       ],
-      "iconAssetId": "pickup-select-261216"
+      "iconAssetId": "pickup-select-261226"
     },
     {
-      "gachaGroupId": "gacha_group-pickup-normal-261216",
+      "gachaGroupId": "gacha_group-pickup-normal-261226",
       "gachaIds": [
-        "gacha-pickup-normal-261216"
+        "gacha-pickup-normal-261226"
       ],
-      "iconAssetId": "pickup-normal-261216"
+      "iconAssetId": "pickup-normal-261226"
+    },
+    {
+      "gachaGroupId": "gacha_group-member-select-261226",
+      "gachaIds": [
+        "gacha-member-select-261226"
+      ],
+      "iconAssetId": "member-select-261226"
+    },
+    {
+      "gachaGroupId": "gacha_group-fixed-261226",
+      "gachaIds": [
+        "gacha-fixed-261226"
+      ],
+      "iconAssetId": "fixed-261226"
     },
     {
       "gachaGroupId": "gacha_group-common-normal-001",
@@ -398,9 +446,12 @@
     "gacha-common-normal-001",
     "gacha-common-ticket_r4-001",
     "gacha-common-ticket_r5-001",
+    "gacha-daily-free10-261226",
     "gacha-fixed-260929",
     "gacha-fixed-261029",
     "gacha-fixed-261126",
+    "gacha-fixed-261226",
+    "gacha-member-select-261226",
     "gacha-pickup-normal-260728",
     "gacha-pickup-normal-260807",
     "gacha-pickup-normal-260817",
@@ -418,6 +469,7 @@
     "gacha-pickup-normal-261126-free",
     "gacha-pickup-normal-261206",
     "gacha-pickup-normal-261216",
+    "gacha-pickup-normal-261226",
     "gacha-pickup-select-260728",
     "gacha-pickup-select-260817",
     "gacha-pickup-select-260829",
@@ -430,7 +482,8 @@
     "gacha-pickup-select-261106",
     "gacha-pickup-select-261114",
     "gacha-pickup-select-261126",
-    "gacha-pickup-select-261216"
+    "gacha-pickup-select-261216",
+    "gacha-pickup-select-261226"
   ],
   "masterVersion": "e1f7d7f19a6cc36e13041897ce84db12594d1fb9647231d0dad466cbd3f37975",
   "notices": {
@@ -523,6 +576,14 @@
       "chs"
     ],
     "notice-marathon_event-normal-011-pre": [
+      "jpn",
+      "eng",
+      "ind",
+      "kor",
+      "cht",
+      "chs"
+    ],
+    "notice-marathon_event-normal-012": [
       "jpn",
       "eng",
       "ind",
@@ -682,6 +743,14 @@
       "cht",
       "chs"
     ],
+    "notice-news-gacha-daily-free10-261226": [
+      "jpn",
+      "eng",
+      "ind",
+      "kor",
+      "cht",
+      "chs"
+    ],
     "notice-news-gacha-fixed-260929": [
       "jpn",
       "eng",
@@ -706,7 +775,23 @@
       "cht",
       "chs"
     ],
+    "notice-news-gacha-fixed-261226": [
+      "jpn",
+      "eng",
+      "ind",
+      "kor",
+      "cht",
+      "chs"
+    ],
     "notice-news-gacha-fixed-beginner-001": [
+      "jpn",
+      "eng",
+      "ind",
+      "kor",
+      "cht",
+      "chs"
+    ],
+    "notice-news-gacha-member-select-261226": [
       "jpn",
       "eng",
       "ind",
@@ -827,6 +912,14 @@
       "chs"
     ],
     "notice-news-gacha-pickup-261216-pre": [
+      "jpn",
+      "eng",
+      "ind",
+      "kor",
+      "cht",
+      "chs"
+    ],
+    "notice-news-gacha-pickup-261226": [
       "jpn",
       "eng",
       "ind",
@@ -1267,6 +1360,14 @@
       "chs"
     ],
     "notice-news-shop-missionpass-261201": [
+      "jpn",
+      "eng",
+      "ind",
+      "kor",
+      "cht",
+      "chs"
+    ],
+    "notice-news-shop-stone-cm_start-261226": [
       "jpn",
       "eng",
       "ind",
