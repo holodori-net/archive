@@ -1,0 +1,15 @@
+{
+  "bannerAssetId": "img_banner_full_shop-membership-270101",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/f6149eecf5d241f5e1d57054e11da03d519e4667bdf158aaf9eca72e8914dbfa/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "ed3f8d72408cbea4364f59d50626eb610f96fc754d6916795403373858ee208b.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/a651f37d24f36b10b597e500a17006cc06bbe5ddb684246cc252506b97fd4a2b.jpg"
+    }
+  ],
+  "startTime": "1798747200000",
+  "title": "新增會員資格「表情」！",
+  "type": 4
+}

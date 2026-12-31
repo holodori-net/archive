@@ -1,0 +1,15 @@
+{
+  "bannerAssetId": "img_banner_full_shop-missionpass-270101",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/2acefc1b5bb88a50dfc282132597804fb958dd4a08fca433d4ca71951860d76b/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "2483871da08c67a7fd6d6f4b9881236f7c4207f6546f4c5f878bd04c288428ed.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/b12bca83971d64aac0f6958939b04381e433e7be6150b116c26548ae1525eb7d.jpg"
+    }
+  ],
+  "startTime": "1798747200000",
+  "title": "January 2027 Mission Pass now live!",
+  "type": 4
+}
