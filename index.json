@@ -18,7 +18,7 @@
     "gacha-pickup-normal-261226",
     "gacha-pickup-select-261226"
   ],
-  "databaseMasterVersion": "e1f7d7f19a6cc36e13041897ce84db12594d1fb9647231d0dad466cbd3f37975",
+  "databaseMasterVersion": "13f35b3818af76ec18a915cd910c7de6f785913b69b84bc6a24c0cca60dfa45a",
   "events": {
     "event_mission-anniv_half_comingup-261225": [
       "jpn",
@@ -420,18 +420,18 @@
       "iconAssetId": "pickup-normal-261226"
     },
     {
-      "gachaGroupId": "gacha_group-member-select-261226",
-      "gachaIds": [
-        "gacha-member-select-261226"
-      ],
-      "iconAssetId": "member-select-261226"
-    },
-    {
       "gachaGroupId": "gacha_group-fixed-261226",
       "gachaIds": [
         "gacha-fixed-261226"
       ],
       "iconAssetId": "fixed-261226"
+    },
+    {
+      "gachaGroupId": "gacha_group-member-select-261226",
+      "gachaIds": [
+        "gacha-member-select-261226"
+      ],
+      "iconAssetId": "member-select-261226"
     },
     {
       "gachaGroupId": "gacha_group-common-normal-001",
@@ -484,7 +484,7 @@
     "gacha-pickup-select-261216",
     "gacha-pickup-select-261226"
   ],
-  "masterVersion": "e1f7d7f19a6cc36e13041897ce84db12594d1fb9647231d0dad466cbd3f37975",
+  "masterVersion": "13f35b3818af76ec18a915cd910c7de6f785913b69b84bc6a24c0cca60dfa45a",
   "notices": {
     "notice-mal-list-confirmed": [
       "jpn",
