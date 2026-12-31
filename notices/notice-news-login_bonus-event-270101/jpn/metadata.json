@@ -1,0 +1,15 @@
+{
+  "bannerAssetId": "img_banner_full_login-bonus-event-270101",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/92aaa59eeccb8e40c394e294e20f8d3acfd1a48ade5e25af25931f0fac638eaf/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "78462437f8ff4d234517c009f5dfd987fa76552e20aab14e5f2ebd9f496e3c8c.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/81a50891c375c8d0e177b92f88bfb7acead6f3deb557b4ef7f436e04027f5b6e.jpg"
+    }
+  ],
+  "startTime": "1798729200000",
+  "title": "新春特別ログインボーナス開催！",
+  "type": 6
+}

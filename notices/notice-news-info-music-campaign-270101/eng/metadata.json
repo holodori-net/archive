@@ -1,0 +1,27 @@
+{
+  "bannerAssetId": "img_banner_full_info-music-campaign-270101",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/59225ed3d97ef7eec078eede83f4dec62915fa285286057b87166ef10439e323/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "4079c7daa46e13a8a3c007a80c7db9953f1b391d477b4e5aedc88cbabf779e42.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/5f27eb12027d31795d4ae1506f948788988f2f067f9e1bb2134273c6a1fc2dba.jpg"
+    },
+    {
+      "path": "a6cc7117a0b9c47fe151d19268eef4a77c697dd43722bfbb9ac10fc3230c8a3b.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/2bae23d01217bb7adab4d67c9db3e23ec781fad73bb4b8787dbba7a10330104d.jpg"
+    },
+    {
+      "path": "21b8706f8c756b5766955fae161ed14ab156b36bcf7ac6ab71ce2ce76c8274fa.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/5d3b9729af41fb83e0c22d4ca1556a17a9e10c9bd85db60f676f2e98ecf5b7bd.jpg"
+    },
+    {
+      "path": "6391f488a6c248acbc3be0c55b77358616bb5401c2f077aa4f2d5e6725a693f4.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/8acf77df9a3b9fbce2631f96a541dc0418286dfcab531907015ce1b3fb80e7af.jpg"
+    }
+  ],
+  "startTime": "1798729200000",
+  "title": "New Year Song Campaign now underway!",
+  "type": 4
+}

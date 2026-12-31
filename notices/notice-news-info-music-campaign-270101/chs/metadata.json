@@ -1,0 +1,27 @@
+{
+  "bannerAssetId": "img_banner_full_info-music-campaign-270101",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/0a77f23b40b0114577edc2f297fc6648069b8077ab550ebe1178b5a64734b4cd/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "e50eaf71563597841a43c75715968b87b8d7e6c65774254b4f2193809a0ec7b1.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/16b359f060ae44502a9a9e410bb4f5d640d1881552aadb5922c4a9551a1a7b88.jpg"
+    },
+    {
+      "path": "a6cc7117a0b9c47fe151d19268eef4a77c697dd43722bfbb9ac10fc3230c8a3b.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/50f774c64516f2476cab202a9e865472f29eeb1ca91d68396843d9affbbb8fcd.jpg"
+    },
+    {
+      "path": "21b8706f8c756b5766955fae161ed14ab156b36bcf7ac6ab71ce2ce76c8274fa.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/c7c1baf82a292e4b3d93fc0001091915c2b4d4bff82290b1592a74dd52ff1287.jpg"
+    },
+    {
+      "path": "6391f488a6c248acbc3be0c55b77358616bb5401c2f077aa4f2d5e6725a693f4.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/18bb2a962360c85c56f64196482863cc3408aabd46d797e65b86dacc8d64b233.jpg"
+    }
+  ],
+  "startTime": "1798729200000",
+  "title": "新春新曲上架纪念活动上线！",
+  "type": 4
+}

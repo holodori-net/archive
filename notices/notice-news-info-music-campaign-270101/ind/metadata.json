@@ -1,0 +1,27 @@
+{
+  "bannerAssetId": "img_banner_full_info-music-campaign-270101",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/b08be385d8d62890b8716fe17af1e7b608b8f4380b7db6410bc22881774afa14/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "0c28b22d4072aaff889098b34b6b0da55fa5e96ef54bbe45b8c4aca302b2a7da.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/31ca86bffea650c2bfe43b53c96e967a076ebfeb79c55d79f4dafbf623c5cf58.jpg"
+    },
+    {
+      "path": "a6cc7117a0b9c47fe151d19268eef4a77c697dd43722bfbb9ac10fc3230c8a3b.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/0ae270da9585f9e48ef526b5532352f70e1061fd3a7125141fcbe4e60a970aae.jpg"
+    },
+    {
+      "path": "21b8706f8c756b5766955fae161ed14ab156b36bcf7ac6ab71ce2ce76c8274fa.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/e85691a2f8ac041cccb2e22f86a78a8427694ff53921c9a4debec89ec96d523c.jpg"
+    },
+    {
+      "path": "6391f488a6c248acbc3be0c55b77358616bb5401c2f077aa4f2d5e6725a693f4.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/b31ca733856a549e78291b61f8d3bc45d5744541b6360c442e7f86adb4dafc5e.jpg"
+    }
+  ],
+  "startTime": "1798729200000",
+  "title": "Campaign Penambahan Lagu Tahun Baru Dimulai!",
+  "type": 4
+}

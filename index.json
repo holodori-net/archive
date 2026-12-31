@@ -16,7 +16,8 @@
     "gacha-fixed-261226",
     "gacha-member-select-261226",
     "gacha-pickup-normal-261226",
-    "gacha-pickup-select-261226"
+    "gacha-pickup-select-261226",
+    "gacha-rockon-270101"
   ],
   "databaseMasterVersion": "13f35b3818af76ec18a915cd910c7de6f785913b69b84bc6a24c0cca60dfa45a",
   "events": {
@@ -392,6 +393,13 @@
       "iconAssetId": "daily-free10-261226"
     },
     {
+      "gachaGroupId": "gacha_group-rockon-270101",
+      "gachaIds": [
+        "gacha-rockon-270101"
+      ],
+      "iconAssetId": "rockon-270101"
+    },
+    {
       "gachaGroupId": "gacha_group-common-ticket_r5-001",
       "gachaIds": [
         "gacha-common-ticket_r5-001"
@@ -482,7 +490,8 @@
     "gacha-pickup-select-261114",
     "gacha-pickup-select-261126",
     "gacha-pickup-select-261216",
-    "gacha-pickup-select-261226"
+    "gacha-pickup-select-261226",
+    "gacha-rockon-270101"
   ],
   "masterVersion": "13f35b3818af76ec18a915cd910c7de6f785913b69b84bc6a24c0cca60dfa45a",
   "notices": {
@@ -934,6 +943,14 @@
       "cht",
       "chs"
     ],
+    "notice-news-gacha-rockon-270101": [
+      "jpn",
+      "eng",
+      "ind",
+      "kor",
+      "cht",
+      "chs"
+    ],
     "notice-news-gift-gp_bestgame-261120": [
       "jpn",
       "eng",
@@ -1007,6 +1024,14 @@
       "chs"
     ],
     "notice-news-info-maintenance-261223": [
+      "jpn",
+      "eng",
+      "ind",
+      "kor",
+      "cht",
+      "chs"
+    ],
+    "notice-news-info-music-campaign-270101": [
       "jpn",
       "eng",
       "ind",
@@ -1198,6 +1223,14 @@
       "cht",
       "chs"
     ],
+    "notice-news-login_bonus-event-270101": [
+      "jpn",
+      "eng",
+      "ind",
+      "kor",
+      "cht",
+      "chs"
+    ],
     "notice-news-minigame-shogi-261124-pre": [
       "jpn",
       "eng",
@@ -1359,6 +1392,14 @@
       "chs"
     ],
     "notice-news-shop-missionpass-261201": [
+      "jpn",
+      "eng",
+      "ind",
+      "kor",
+      "cht",
+      "chs"
+    ],
+    "notice-news-shop-pack-new_year-270101": [
       "jpn",
       "eng",
       "ind",

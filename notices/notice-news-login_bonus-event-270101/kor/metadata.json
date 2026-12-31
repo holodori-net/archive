@@ -1,0 +1,15 @@
+{
+  "bannerAssetId": "img_banner_full_login-bonus-event-270101",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/21bae6d69b2cb76d9882619ddf5c188473ca5ed93213326de1377199a24b2afa/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "b0ace1af4e4384bc5ada513aa1c476b0beabd7d8510c36a9c0168dd4ab4754ad.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/c2d99790fc24f5f69dbe61e53693282af67582710c71fbe0000e6139e62fe0b7.jpg"
+    }
+  ],
+  "startTime": "1798729200000",
+  "title": "신년 특별 로그인 보너스 개최!",
+  "type": 6
+}

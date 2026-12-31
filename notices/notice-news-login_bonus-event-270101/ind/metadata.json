@@ -1,0 +1,15 @@
+{
+  "bannerAssetId": "img_banner_full_login-bonus-event-270101",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/150682094d14bed6bdfca3d4fe69f8aae258556de72b79dc0e9b122d8d82c477/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "5b65e8561bc2e98d074ce807fe0fe73bf226b6e298f508361bb773f2db4e7f96.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/f14827aa99e170b34b3aabd4e8e47e8677a6ee7a860be069be59d068ec0db912.jpg"
+    }
+  ],
+  "startTime": "1798729200000",
+  "title": "Bonus Login Spesial Tahun Baru Dimulai!",
+  "type": 6
+}

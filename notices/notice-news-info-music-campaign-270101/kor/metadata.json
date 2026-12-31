@@ -1,0 +1,27 @@
+{
+  "bannerAssetId": "img_banner_full_info-music-campaign-270101",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/0396359717c70ccbbf8c848439226b874b09e715de49aea36e82ae8c6ed13c33/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "afbb3fc5a89ea8e1eb08e0f68316d0645a2a744bca37e6a0b9a37092b1bd605c.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/ad9e6980543a42508f6fc076afe327f00916f0a4950910568e6ed9c389c6e038.jpg"
+    },
+    {
+      "path": "a6cc7117a0b9c47fe151d19268eef4a77c697dd43722bfbb9ac10fc3230c8a3b.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/466d74466aa8df6065cd79362d0d0fba5c17e1a96f46bd5668647454c77e1c9c.jpg"
+    },
+    {
+      "path": "21b8706f8c756b5766955fae161ed14ab156b36bcf7ac6ab71ce2ce76c8274fa.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/e33103ce7c737f744a07ec66a96d5b3f80666cdbc1b78be951e29616de14940d.jpg"
+    },
+    {
+      "path": "6391f488a6c248acbc3be0c55b77358616bb5401c2f077aa4f2d5e6725a693f4.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/aa3b64063f7c367edc4ad1e821e8971b0cc43c2dcd0e4bd506dc05897b46a411.jpg"
+    }
+  ],
+  "startTime": "1798729200000",
+  "title": "신년 악곡 추가 캠페인 개최!",
+  "type": 4
+}

@@ -1,0 +1,15 @@
+{
+  "bannerAssetId": "img_banner_full_login-bonus-event-270101",
+  "detailUrl": "https://static.game-hololive-dreams.com/html/notice/36e0d37e2b8c6d8b8d8a75f9048109fb19d98dcd4979434fbc25f5c646707f01/index.html",
+  "externalUrl": "",
+  "htmlPath": "index.html",
+  "images": [
+    {
+      "path": "3accfde613d4cc3785f75bc3de918836a7ee7970e4e6f8afc0ab8288861f2d27.jpg",
+      "sourceUrl": "https://static.game-hololive-dreams.com/html/assets/6b7cfb731a9e8ba05477d27ddec39b2cc27fe1b0ea8ed2fcfa57b4816d82ae9f.jpg"
+    }
+  ],
+  "startTime": "1798729200000",
+  "title": "Special New Year Login Bonus now underway!",
+  "type": 6
+}
